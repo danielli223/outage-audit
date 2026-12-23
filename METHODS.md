@@ -243,3 +243,37 @@ The third group by code illustrates a different question. A single order spannin
 The two segments together reached just one open annual history and settled none. The full 2025 emergency file contained 11,580,049 rows. Requiring a unique clock pair and occurrence per associated number and a single number per occurrence reached 33 of the 75 open annual histories. Fixing one unit per matched order settled two, full weight 20. With order equal to occurrence ID and one interval and associated number per ID, 38 were reached and six or 28 settled. Reverse uniqueness preserved decisions. Keeping a single copy per complete interruption row raised the unit counts to four and ten, preserving the full-weight counts. All 50 row groups in the 2024-labelled emergency file showed 2025 starts in metadata.
 
 The registers may share upstream systems. No customer identity, independent observation, affected weight, cross-year generalization, true operational cost or representative deployment has been established. The linkages measure how conditional restrictions change the set of supported decisions.
+
+
+## 7. Comparing reports on the archived inputs
+
+These additional checks are exploratory. They retain the controls above. All three result files are under outage-replay/cycle-2/evidence/comparisons-03.
+
+### Which calibration information is available?
+
+For each grid and each method, scores.csv uses the same 239 histories starting in 2025. The three methods use net uniform retention, the flag midpoint and the exact-carry midpoint. Preserve all certificates first in the pooled ranks, then use decreasing absolute distance from 0.1 and key order. A score of 0.1 accepts. The archived predictions are unchanged for offset “none”. For “same” use the median signed error (score minus sampled reference share) of the other operators that year. Each numbered offset instead takes one of the 38 archived 2024 leave-one-operator-out medians for that method and grid and applies it to the entire 2025 panel. A number identifies a 2024 fold only. There is no matching to 2025. Subtract the offset and clip to the information bounds before ranking. This compares available timing at fixed quotas. It supplies neither a fitted new predictor nor a prospective choice among offsets. Prior labels predate the annual panel but 37 of the 38 reporting abbreviations recur.
+
+Each row gives wrong acceptances, wrong rejections and deferrals. Add one for a deferral and either ten and one or one and ten for the two types of error. These are scenarios. At 216 pooled answers net errors drop from four and five to three each with all prior offsets. At half hours the flag's original four errors become three to six with prior offsets and seven with same-year labels. At 239 half-hour answers, the exact midpoint goes from 0/8 to 2/7 wrong acceptances/rejections for every prior offset. Loss changes from 8 to 27 at 10/1, and from 80 to 72 at 1/10. No measured cost follows.
+
+The operator comparison reserves the ceiling of nine tenths of each abbreviation's count, producing 229 answers. It keeps certificate priority within each operator. This hard quota defers one exact-carry certificate on either grid. The alternative floor keeps it, for 230 answers. For the unadjusted exact midpoint both allocation rules give six errors on each grid. Pooled rankings at those same counts have four and five errors respectively, compared with zero at 216. Quotas and selected histories matter. This is allocation within the same annual panel.
+
+### What carries across the start-year boundary?
+
+Boundary.csv pools the two available start cohorts without a join. Use the recorded affected counts times retained copies. Shift 2024 tick indices by the length of the leap year. At quarter hours let s and e be the resulting first and excluded last tick and h the window end measured from January 1, 2025, 00:00. A copy contributes its weight times max(0, min(e,h) − max(0,s)) to exposure. For excess replace s by s + 32, retaining the original onset. Use 16 at half hours. The last window stops at the start of 2026. A row first visible at the boundary can have started shortly before it.
+
+In the first tick 115 prior histories contribute 6,008 units, of which 5,924 occupied the preceding quarter-hour tick and 446 have reached eight hours. New starts add 34. Over the first six hours the new panel gives zero excess out of 70,538 unit-ticks. The two together give 40,626 out of 160,190. The corresponding half-hour counts are zero of 34,330 and 19,641 of 80,001. Adding the older cohort changes acceptance to rejection on both grids. The first day accepts and the year rejects with either treatment. These pooled windows neither change the original start-cohort determinations nor recover complete incoming stocks, linked groups, prior unobserved years or a live feed.
+
+### Why no single standard age matches the pair with trusted elapsed exposure
+
+Use both grids on the same histories selected by sampled quarter-hour excess shares from 8 through 12 percent inclusive. These are 29 original histories in 2024 and 50 in 2025. For each standard age separately, retain the stock and that age timeline. Try the observed sampled intervals. For an age below eight hours, enter the age series on its positive rises and match falls by ending oldest or youngest first. Prepend the required ticks, then fill remaining stock as in section 2. For a longer age, split each run ending by the year boundary and lasting at most that age into single ticks. Verify stock and reported age at every tick. This uses sampled age defined by consecutive occupied ticks.
+
+For each candidate try the two endpoint choices from section 3 and keep only nonnegative exposure fills. The code checks sampled occupancy, year start and the onset deadline. Invisible episodes fill the exact difference in seconds without contributing excess. In age-limits.csv each row gives the original trusted D and two excess values and construction choices with 10 low ≤ D < 10 high. A row therefore forces abstention for any valid procedure using these messages. Absence of a row implies nothing. Counts of distinct such histories give the following lower bounds.
+
+| Year and grid | 1 h | 3 h | 6 h | 12 h | 24 h | 48 h | Exact 6 h abstentions | Exact pair abstentions |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2024 15 min | 24 | 18 | 6 | 16 | 18 | 18 | 8 | 5 |
+| 2024 30 min | 28 | 19 | 12 | 21 | 21 | 21 | 16 | 11 |
+| 2025 15 min | 45 | 32 | 11 | 28 | 30 | 30 | 15 | 10 |
+| 2025 30 min | 49 | 38 | 20 | 32 | 34 | 34 | 31 | 20 |
+
+The final two columns use the entire panels and the separately verified maxima in section 3. In every row the other five standard ages each leave more histories ambiguous than the pair, even counting only the displayed near cases. For six hours alone use the exact full-panel abstentions, especially the 31 versus 20 at half hours in 2025. Thus two fields are needed to attain this pair's elapsed coverage among fixed subsets of these standard ages on each of these four panels with trusted exposure. This does not prove that all six do no better, or extend to other calendars, modified records, active carry-in or asynchronous clocks.

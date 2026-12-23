@@ -60,3 +60,8 @@ Under outage-replay/cycle-2/evidence, treated-inputs-01 contains the projected s
 ## Further offline checks
 
 See METHODS.md for a guide to the additional calculations. The top-level command also checks the shifted bounds and opposing elapsed histories for the 84 six-hour and 31 transfer-pair abstentions in elapsed-01, reconstructs the margins, recurrent-operator strata and withheld cells in release-02 and checks losses-01.csv against decision-level records. The original four source digests are in source-identity-01.txt. From outage-replay/cycle-2/evidence the optional source_identity.py expects the path to AUDIT.md and the four original Parquet files as arguments. The optional segment_funnel.py takes the rebuilt projection directory and a placeholder output path as arguments and prints first-segment counts for comparison with segment-funnel-01.csv. Both optional procedures need the original source material. The offline command does not download it.
+
+
+## Additional archived comparisons
+
+The same command checks the two exploratory programs prior_scores.py and elapsed_singles.py against the three tables in outage-replay/cycle-2/evidence/comparisons-03. It rebuilds all 605 pairs of opposing histories for the six standard single ages in the near-threshold strata, the two-cohort boundary results and the matched quota and loss comparisons. See METHODS.md section 7. All calculations use existing public derivatives. These tests do not train a model, infer identity across years or collect operational costs.

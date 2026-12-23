@@ -53,11 +53,15 @@ def check():
             assert (tmp/'release2'/name).read_bytes()==(extra/'release-02'/name).read_bytes()
         run(extra,['losses.py',tmp/'losses.csv'])
         assert (tmp/'losses.csv').read_bytes()==(extra/'losses-01.csv').read_bytes()
+        run(extra,['prior_scores.py',tmp/'cmp'],'comparisons-03.log')
+        run(extra,['elapsed_singles.py',tmp/'cmp'],'age-limits-02.log')
+        for name in ['scores.csv','boundary.csv','age-limits.csv']:
+            assert (tmp/'cmp'/name).read_bytes()==(extra/'comparisons-03'/name).read_bytes()
         run(extra,['dated_single.py',tmp,tmp/'dated2'])
         for name in ['dated.csv','summary.csv']:
             new=(tmp/'dated2'/name).read_bytes()
             assert new==(extra/'dated-02'/name).read_bytes()
             prev=(tmp/'dated'/name).read_bytes()
             assert [v for v in new.splitlines() if b',twelve,' not in v]==prev.splitlines()
-    print('Matched sampled and continuous certificates, annual summaries, exploratory order constraints, single-age witnesses, transfer and treated-input optimization, median correction, daily prices, dated queries, identifier variants, source multiplicity checks, shifted objectives, withheld cells, loss tables and strata. No raw source acquisition or operational validation.',flush=True)
+    print('Matched sampled and continuous certificates, annual summaries, exploratory order constraints, single-age witnesses, transfer and treated-input optimization, median correction, daily prices, dated queries, identifier variants, source multiplicity checks, shifted objectives, withheld cells, loss tables, strata, prior offsets, operator quotas, adjacent cohorts and elapsed single-age witnesses. No raw source acquisition or operational validation.',flush=True)
 if __name__=='__main__':check()

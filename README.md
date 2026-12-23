@@ -4,6 +4,10 @@ Given an outage count every 15 minutes, can an auditor tell how much interruptio
 
 Read [the methods guide](METHODS.md) for the derivations, a map from questions to evidence, and the assumptions behind the decision and cost comparisons. Section 3 explains why the same readings can support different conclusions when the precise start and end times are unknown.
 
+## Additional checks in version 1.2
+
+The new analyses compare each standard age count with the pair, apply earlier correction values to later records and test how interruptions crossing the year boundary affect the first few hours. These are exploratory analyses of the archived records. The original [version 1.1](https://github.com/danielli223/outage-audit/releases/tag/v1.1) remains available.
+
 ## Reproduce the results
 
 [Download the verification archive](https://github.com/danielli223/outage-audit/releases/latest/download/outage-audit.zip) and extract it. In the extracted `outage-audit` folder, use Python 3.11 on macOS or Linux with more than 12 GiB of free disk space.

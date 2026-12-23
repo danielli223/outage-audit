@@ -1,0 +1,36 @@
+boundary 15 1 115 5924 6008 446 34 0 6042 446 True True
+boundary 15 24 115 5924 89652 40626 70538 0 160190 40626 True False
+boundary 15 96 115 5924 160373 110899 2076078 79500 2236451 190399 True True
+boundary 15 35040 115 5924 163946 114472 918208568 163240358 918372514 163354830 False False
+boundary 30 1 115 5915 6008 446 34 0 6042 446 True True
+boundary 30 12 115 5915 45671 19641 34330 0 80001 19641 True False
+boundary 30 48 115 5915 81958 55655 1037532 39058 1119490 94713 True True
+boundary 30 17520 115 5915 83754 57451 458817304 81590856 458901058 81648307 False False
+scores 15 net_uniform 216 pooled [(1, 3), (1, 2)] [((1, 2), 38)]
+scores 15 net_uniform 229 pooled [(2, 6), (2, 5)] [((2, 5), 38)]
+scores 15 net_uniform 229 operator [(2, 7), (3, 5)] [((3, 5), 38)]
+scores 15 net_uniform 239 pooled [(2, 10), (3, 6)] [((3, 6), 38)]
+scores 15 mid_flag 216 pooled [(3, 0), (1, 2)] [((1, 2), 38)]
+scores 15 mid_flag 229 pooled [(4, 2), (2, 5)] [((2, 4), 38)]
+scores 15 mid_flag 229 operator [(5, 2), (3, 5)] [((3, 5), 38)]
+scores 15 mid_flag 239 pooled [(6, 3), (4, 7)] [((3, 6), 10), ((3, 7), 24), ((4, 6), 4)]
+scores 15 mid_exact 216 pooled [(0, 0), (0, 0)] [((0, 0), 38)]
+scores 15 mid_exact 229 pooled [(0, 4), (1, 3)] [((0, 3), 38)]
+scores 15 mid_exact 229 operator [(1, 5), (1, 5)] [((1, 5), 38)]
+scores 15 mid_exact 230 pooled [(0, 5), (1, 3)] [((0, 3), 34), ((1, 3), 4)]
+scores 15 mid_exact 230 floor [(1, 5), (1, 5)] [((1, 5), 38)]
+scores 15 mid_exact 239 pooled [(1, 8), (2, 7)] [((2, 7), 38)]
+scores 30 net_uniform 216 pooled [(0, 5), (0, 3)] [((0, 3), 38)]
+scores 30 net_uniform 229 pooled [(0, 10), (1, 5)] [((0, 6), 33), ((1, 5), 5)]
+scores 30 net_uniform 229 operator [(0, 10), (1, 6)] [((1, 7), 5), ((1, 8), 33)]
+scores 30 net_uniform 239 pooled [(0, 13), (3, 8)] [((1, 10), 30), ((1, 11), 3), ((2, 9), 5)]
+scores 30 mid_flag 216 pooled [(4, 0), (2, 5)] [((0, 5), 3), ((1, 2), 11), ((1, 3), 19), ((1, 5), 1), ((2, 2), 3), ((3, 2), 1)]
+scores 30 mid_flag 229 pooled [(4, 2), (3, 5)] [((3, 5), 35), ((3, 6), 1), ((3, 7), 2)]
+scores 30 mid_flag 229 operator [(3, 2), (3, 7)] [((2, 8), 3), ((3, 6), 34), ((3, 7), 1)]
+scores 30 mid_flag 239 pooled [(5, 5), (4, 8)] [((4, 7), 15), ((4, 8), 20), ((4, 10), 3)]
+scores 30 mid_exact 216 pooled [(0, 0), (0, 0)] [((0, 0), 38)]
+scores 30 mid_exact 229 pooled [(0, 4), (0, 3)] [((0, 3), 38)]
+scores 30 mid_exact 229 operator [(0, 6), (1, 5)] [((1, 5), 38)]
+scores 30 mid_exact 230 pooled [(0, 5), (0, 4)] [((0, 3), 38)]
+scores 30 mid_exact 230 floor [(0, 6), (1, 5)] [((1, 5), 38)]
+scores 30 mid_exact 239 pooled [(0, 8), (2, 7)] [((2, 7), 38)]
