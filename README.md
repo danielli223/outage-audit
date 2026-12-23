@@ -2,6 +2,8 @@
 
 Given an outage count every 15 minutes, can an auditor tell how much interruption time fell beyond eight hours per episode? This archive includes the data used in the calculations, bounds on the answer, and examples where the same counts support opposite decisions.
 
+Read [the methods guide](METHODS.md) for the derivations, a map from questions to evidence, and the assumptions behind the decision and cost comparisons. Section 3 explains why the same readings can support different conclusions when the precise start and end times are unknown.
+
 ## Reproduce the results
 
 [Download the verification archive](https://github.com/danielli223/outage-audit/releases/latest/download/outage-audit.zip) and extract it. In the extracted `outage-audit` folder, use Python 3.11 on macOS or Linux with more than 12 GiB of free disk space.

@@ -12,7 +12,7 @@ def run(folder,args,expected=None):
     for k in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','VECLIB_MAXIMUM_THREADS','MKL_NUM_THREADS','BLIS_NUM_THREADS','NUMEXPR_NUM_THREADS'):env[k]='1'
     p=subprocess.run(['nice','-n','15',sys.executable,'-B',*map(str,args)],check=True,cwd=folder,env=env,stdout=subprocess.PIPE,text=True,timeout=300)
     if expected:assert p.stdout==(folder/expected).read_text(),expected
-    print('Matched',args[0],expected if expected else p.stdout.strip().splitlines()[-1],flush=True)
+    print('Matched',args[0],expected if expected else (p.stdout.strip().splitlines() or ['ok'])[-1],flush=True)
 def check():
     assert __debug__ and sys.version_info>=(3,11)
     files=(home/'SHA256SUMS').read_text().splitlines()
@@ -47,11 +47,17 @@ def check():
         run(extra,['correction.py',tmp/'correction'],'correction-01.log')
         for name in ['detail.csv','summary.csv']:
             assert (tmp/'correction'/name).read_bytes()==(extra/'correction-01'/name).read_bytes()
+        run(extra,['elapsed_v2.py','check','elapsed-01'],'elapsed-01.log')
+        run(extra,['release_v2.py',tmp/'release2'],'release-02.log')
+        for name in ['margin.csv','recurrence.csv','suppression.csv','suppression-detail.csv']:
+            assert (tmp/'release2'/name).read_bytes()==(extra/'release-02'/name).read_bytes()
+        run(extra,['losses.py',tmp/'losses.csv'])
+        assert (tmp/'losses.csv').read_bytes()==(extra/'losses-01.csv').read_bytes()
         run(extra,['dated_single.py',tmp,tmp/'dated2'])
         for name in ['dated.csv','summary.csv']:
             new=(tmp/'dated2'/name).read_bytes()
             assert new==(extra/'dated-02'/name).read_bytes()
             prev=(tmp/'dated'/name).read_bytes()
             assert [v for v in new.splitlines() if b',twelve,' not in v]==prev.splitlines()
-    print('Matched sampled and continuous certificates, annual summaries, exploratory order constraints, single-age witnesses, transfer and treated-input optimization, median correction, daily prices, dated queries, identifier variants, source multiplicity checks and strata. No raw source acquisition or operational validation.',flush=True)
+    print('Matched sampled and continuous certificates, annual summaries, exploratory order constraints, single-age witnesses, transfer and treated-input optimization, median correction, daily prices, dated queries, identifier variants, source multiplicity checks, shifted objectives, withheld cells, loss tables and strata. No raw source acquisition or operational validation.',flush=True)
 if __name__=='__main__':check()

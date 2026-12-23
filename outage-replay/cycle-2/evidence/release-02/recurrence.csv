@@ -1,0 +1,7 @@
+panel,recurrent,N,ops,near,flags,nearflags,demand,neardemand,newT,newP
+original,1,238,37,50,71,1,4,0,,
+original,0,1,1,0,0,0,0,0,1593558,12678
+unique,1,238,37,50,71,1,5,0,,
+unique,0,1,1,0,0,0,0,0,796779,6339
+half,1,238,37,50,71,1,5,0,,
+half,0,1,1,0,0,0,0,0,796779,6339
