@@ -1,0 +1,26 @@
+Exploratory summary-only check. One unit refers to a bound of one on endpoint changes at a single boundary.
+Verified run/records.jsonl.gz 6b3f46c33f4ea90ed47fe420c9317338491a07ea68c872eeeedd3eb60d21355a
+Verified tables/cost-keys.csv 6718b0108a17f144ffbb186ef7995413a52cc45007368264f78dda3d14f5ad55
+{
+  "M": 4982357,
+  "dense_pair": 43733907,
+  "exact_arbitrary_abstain": 152,
+  "exact_arbitrary_accept": 53,
+  "exact_arbitrary_reject": 31,
+  "exact_one_unit_abstain": 52,
+  "exact_one_unit_accept": 57,
+  "exact_one_unit_reject": 127,
+  "flag": 68768,
+  "flag_arbitrary_abstain": 168,
+  "flag_arbitrary_accept": 53,
+  "flag_arbitrary_reject": 15,
+  "flag_one_unit_abstain": 93,
+  "flag_one_unit_accept": 53,
+  "flag_one_unit_reject": 90,
+  "index_max": 127566,
+  "index_min": 127359,
+  "q": 80106,
+  "tight_max": 127509,
+  "tight_min": 127416
+}
+Checks passed

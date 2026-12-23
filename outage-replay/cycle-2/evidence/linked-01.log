@@ -1,0 +1,20 @@
+cohort 1 emergency 120445 orders 69288 unique 69190 {'cpu': 0.5787, 'wall': 1.8126, 'peak_rss': 237944832}
+cohort 1 rows 52100 raw groups 98 exact matched orders 0 {'cpu': 0.6164, 'wall': 1.9269, 'peak_rss': 248774656}
+1 positive groups 98 joint decisions Counter({('A', 'A'): 88, ('R', 'R'): 6, ('?', '?'): 4})
+n 52100
+matches 0
+T 31481232
+matched_T 0
+orders 0
+first change None
+summed widths 691952 691952 {'cpu': 0.7382, 'wall': 2.3085, 'peak_rss': 249593856}
+cohort 2 emergency 176234 orders 102000 unique 101885 {'cpu': 1.1883, 'wall': 3.7177, 'peak_rss': 327155712}
+cohort 2 rows 107047 raw groups 115 exact matched orders 38522 {'cpu': 1.2737, 'wall': 3.9815, 'peak_rss': 349274112}
+2 positive groups 115 joint decisions Counter({('R', 'R'): 77, ('A', 'A'): 15, ('?', 'A'): 10, ('?', '?'): 7, ('?', 'R'): 6})
+n 107047
+matches 77222
+T 78462488
+matched_T 36337832
+orders 38520
+first change {'group': 3, 'n': 1798, 'matches': 1522, 'sampled': 1780, 'corroborated': 1522, 'orders': 759, 'T': 799206, 'P': 59808, 'matched_T': 378826, 'L': 41394, 'U': 81398, 'base': '?', 'L_link': 55260, 'U_link': 61440, 'linked': 'A'}
+summed widths 5087217 1230641 {'cpu': 1.5109, 'wall': 4.7216, 'peak_rss': 350240768}

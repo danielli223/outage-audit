@@ -1,0 +1,21 @@
+panel 1 reporting groups 98 visible matches 0 linked groups 0
+base/unit/all/single Counter({('A', 'A', 'A', '-'): 88, ('R', 'R', 'R', '-'): 6, ('?', '?', '?', '-'): 4})
+first unit None
+first single None
+widths 691952 691952 691952 {'cpu': 0.7026, 'wall': 2.1976, 'peak_rss': 254541824}
+panel 2 reporting groups 115 visible matches 38520 linked groups 115
+base/unit/all/single Counter({('R', 'R', 'R', '-'): 77, ('A', 'A', 'A', '-'): 15, ('?', '?', '?', '-'): 7, ('?', '?', 'R', '?'): 6, ('?', '?', 'A', '?'): 5, ('?', 'A', 'A', 'A'): 2, ('?', '?', 'A', 'A'): 2, ('?', 'A', 'A', '?'): 1})
+first unit {'panel': 2, 'group': 3, 'view': 'raw', 'n': 1780, 'T': 799206, 'P': 59808, 'orders': 759, 'L': 41394, 'U': 81398, 'base': '?', 'unit_L': 45118, 'unit_U': 74854, 'unit': 'A', 'all_L': 55260, 'all_U': 61440, 'all': 'A', 'attempts': 205, 'single': 'A', 'weight': 66, 'length': 137, 'single_L': 41394, 'single_U': 79872}
+first single {'panel': 2, 'group': 3, 'view': 'raw', 'n': 1780, 'T': 799206, 'P': 59808, 'orders': 759, 'L': 41394, 'U': 81398, 'base': '?', 'unit_L': 45118, 'unit_U': 74854, 'unit': 'A', 'all_L': 55260, 'all_U': 61440, 'all': 'A', 'attempts': 205, 'single': 'A', 'weight': 66, 'length': 137, 'single_L': 41394, 'single_U': 79872}
+widths 5087217 4674784 1230641 {'cpu': 1.4472, 'wall': 4.5237, 'peak_rss': 349618176}
+annual possible group codes 11 {'cpu': 1.4587, 'wall': 4.5627, 'peak_rss': 349618176}
+panel original reporting groups 11 visible matches 5218 linked groups 7
+base/unit/all/single Counter({('R', 'R', 'R', '-'): 5, ('A', 'A', 'A', '-'): 3, ('?', '?', '?', '-'): 3})
+first unit None
+first single None
+widths 2958334 2880428 2227264 {'cpu': 2.6624, 'wall': 8.3217, 'peak_rss': 374964224}
+panel unique reporting groups 11 visible matches 5218 linked groups 7
+base/unit/all/single Counter({('R', 'R', 'R', '-'): 5, ('A', 'A', 'A', '-'): 3, ('?', '?', '?', '-'): 3})
+first unit None
+first single None
+widths 1479167 1400488 1113632 {'cpu': 2.6626, 'wall': 8.3219, 'peak_rss': 374964224}

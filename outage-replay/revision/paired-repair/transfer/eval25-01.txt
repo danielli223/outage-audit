@@ -1,0 +1,8 @@
+completed 40 80 {'cpu': 1.0695, 'wall': 3.345, 'peak_rss': 140935168}
+completed 80 160 {'cpu': 1.7695, 'wall': 5.5299, 'peak_rss': 141623296}
+completed 120 240 {'cpu': 2.5793, 'wall': 8.0637, 'peak_rss': 142163968}
+completed 160 320 {'cpu': 3.3615, 'wall': 10.5079, 'peak_rss': 142753792}
+completed 200 400 {'cpu': 4.1862, 'wall': 13.0903, 'peak_rss': 143310848}
+done 2025 239 478 3346 0 {'cpu': 4.9311, 'wall': 15.4189, 'peak_rss': 144031744}
+Exclusive execution 2026-12-22T15:00:43.154729+00:00 exit 0 CPU 4.993 wall 15.603 peak RSS 144064512
+Exclusive execution 2026-12-22T15:01:07.404977+00:00 exit 0 CPU 0.064 wall 0.208 peak RSS 20217856

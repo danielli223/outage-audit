@@ -1,0 +1,4 @@
+order comparison Counter({('R', 'R'): 127, ('A', 'A'): 57, ('?', 'R'): 29, ('?', 'A'): 21, ('?', '?'): 2}) {'cpu': 1.8573, 'wall': 5.8081, 'peak_rss': 219381760}
+Exact row multiplicities Counter({2: 740836, 4: 1078, 6: 12}) histories 239 {'cpu': 3.5224, 'wall': 11.0111, 'peak_rss': 348487680}
+operators shared, 24 only, 25 only 37 1 1
+finished 478 {'cpu': 6.3014, 'wall': 19.6946, 'peak_rss': 355467264}

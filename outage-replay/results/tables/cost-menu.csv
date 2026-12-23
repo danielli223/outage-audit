@@ -1,0 +1,10 @@
+field,groups,bytes,median_bytes
+paired_bit,236,236,1.0
+tri_bits,236,236,1.0
+paired_total,236,711,3.0
+exact_pair,236,1329,6.0
+paired_menu,236,472,2.0
+tri_menu,236,944,4.0
+paired_totals,236,3220,14.0
+exact_pairs,236,6303,27.0
+histogram,236,21866983,92232.0

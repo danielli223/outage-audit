@@ -1,0 +1,4 @@
+recomputed selective ranking, errors and exposure 2024 28
+reproduced 2024 stages 2832 trusted 944 and all 28 original quota checks
+verified 472 baseline histories/grids
+Exclusive execution 2026-12-22T15:00:26.731665+00:00 exit 0 CPU 0.088 wall 0.279 peak RSS 29966336

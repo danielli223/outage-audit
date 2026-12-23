@@ -1,0 +1,5 @@
+Expected counts by enumeration 2118 {'cpu': 0.3207, 'wall': 1.0073, 'peak_rss': 60342272}
+Random weighted continuous tests 1350
+17-hour control 4 ticks/hour 7 9 68 R
+17-hour control 2 ticks/hour 3 5 34 ?
+Hidden-run control reverses continuous decision. Checks passed {'cpu': 0.3628, 'wall': 1.1367, 'peak_rss': 60342272}

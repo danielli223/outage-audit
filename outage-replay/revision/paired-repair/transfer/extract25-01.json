@@ -1,0 +1,38 @@
+{
+  "year": 2025,
+  "source": "9dac58b9b3c1f5eb5633dd853dc0f203bd9a703bedd1f41c968889a1a7e6eea5",
+  "counts": {
+    "scanned": 19424656,
+    "selected": 1518672,
+    "outside_or_missing_start": 0,
+    "missing_end": 0,
+    "nonpositive_length": 26870,
+    "nonpositive_weight": 5756,
+    "valid": 1486056,
+    "beyond": 982
+  },
+  "months": {
+    "1": 149596,
+    "2": 123336,
+    "3": 123044,
+    "4": 116388,
+    "5": 110432,
+    "6": 95348,
+    "7": 106626,
+    "8": 106922,
+    "9": 128610,
+    "10": 135730,
+    "11": 135514,
+    "12": 154510
+  },
+  "keys": 239,
+  "operators": 38,
+  "touches_prior": 11,
+  "max_batch_bytes": 1884160,
+  "max_history": 28534,
+  "limits": {
+    "cpu": 2.471,
+    "wall": 7.7222,
+    "peak_rss": 188694528
+  }
+}

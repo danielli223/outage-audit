@@ -1,0 +1,5 @@
+M05 15 minutes [4, 8] {'block': (8, 8), 'lag3': (8, 8), 'lag4': (8, 8), 'strip5': (8, 8), 'flag': (8, 8), 'inter_flag': (8, 8), 'joint_flag': (8, 8), 'exact': (8, 8), 'inter_exact': (8, 8), 'joint_exact': (8, 8)}
+M05 30 minutes [2, 4] {'block': (4, 4), 'lag3': (4, 4), 'lag4': (4, 4), 'strip5': (4, 4), 'flag': (4, 4), 'inter_flag': (4, 4), 'joint_flag': (4, 4), 'exact': (4, 4), 'inter_exact': (4, 4), 'joint_exact': (4, 4)}
+280 synthetic histories checked {'cpu': 0.5803, 'wall': 1.8149, 'peak_rss': 122028032}
+checked leap-year, year-end, sparse coding and closures 4 96 {'cpu': 0.791, 'wall': 2.482, 'peak_rss': 155762688}
+checked leap-year, year-end, sparse coding and closures 2 96 {'cpu': 0.8261, 'wall': 2.5916, 'peak_rss': 162660352}

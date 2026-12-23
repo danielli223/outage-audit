@@ -1,0 +1,15 @@
+1 number eligible, visible matches, open, newly classified unit/all 98 0 4 Counter({('?', '?'): 4}) {'cpu': 0.7887, 'wall': 2.4696, 'peak_rss': 265289728}
+1 occid eligible, visible matches, open, newly classified unit/all 98 13543 4 Counter({('?', 'A'): 2, ('?', '?'): 1, ('?', 'R'): 1}) {'cpu': 0.7889, 'wall': 2.4698, 'peak_rss': 265289728}
+1 strict eligible, visible matches, open, newly classified unit/all 98 13543 4 Counter({('?', 'A'): 2, ('?', '?'): 1, ('?', 'R'): 1}) {'cpu': 0.789, 'wall': 2.4699, 'peak_rss': 265289728}
+example 3 weights [33, 33]
+original T 799206 L/U 41394 81398 matching weight 66
+fixed 1 L/U 41394 81375 result ?
+fixed 33 L/U 41394 80639 result ?
+fixed 66 L/U 41394 79872 result A
+Matching-class distinct vs actual distinct 899 899
+one-order-time-weight T 399603 L/U 20697 40699 matching weight 33
+fixed 1 L/U 20697 40676 result ?
+fixed 33 L/U 20697 39936 result A
+2 number eligible, visible matches, open, newly classified unit/all 115 38520 23 Counter({('?', '?'): 7, ('?', 'A'): 7, ('?', 'R'): 6, ('A', 'A'): 3}) {'cpu': 1.7261, 'wall': 5.3982, 'peak_rss': 383057920}
+2 occid eligible, visible matches, open, newly classified unit/all 115 38520 23 Counter({('?', '?'): 7, ('?', 'A'): 7, ('?', 'R'): 6, ('A', 'A'): 3}) {'cpu': 1.7264, 'wall': 5.3984, 'peak_rss': 383057920}
+2 strict eligible, visible matches, open, newly classified unit/all 115 38520 23 Counter({('?', '?'): 7, ('?', 'A'): 7, ('?', 'R'): 6, ('A', 'A'): 3}) {'cpu': 1.7265, 'wall': 5.3985, 'peak_rss': 383057920}

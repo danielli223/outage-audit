@@ -1,0 +1,14 @@
+Example 15 1.75 to 2.25 of 17 hours R
+Example 30 1.5 to 2.5 of 17 hours ?
+(15, 'both') {'chord_?': 9, 'chord_A': 73, 'chord_R': 154, 'chord_covered': 510844893310000, 'intersection_?': 6, 'intersection_A': 74, 'intersection_R': 156, 'intersection_covered': 513454389908000, 'noD_exact': 66, 'noD_flag': 64, 'noD_joint_flag': 65, 'noD_joint_one': 61, 'noD_joint_plain': 3, 'noD_one': 61, 'noD_plain': 3, 'pct': 98.1776, 'shift_?': 6, 'shift_A': 74, 'shift_R': 156, 'shift_covered': 513454389908000, 'total': 522985076729000}
+(15, 'exact') {'?': 60, 'A': 53, 'R': 123, 'contrast': 44, 'withoutD': 44}
+(15, 'flag') {'?': 102, 'A': 48, 'R': 86, 'contrast': 43, 'withoutD': 43}
+(15, 'six') {'chord_?': 13, 'chord_A': 73, 'chord_R': 150, 'chord_covered': 497891935602000, 'intersection_?': 10, 'intersection_A': 74, 'intersection_R': 152, 'intersection_covered': 505255066343000, 'noD_exact': 66, 'noD_flag': 64, 'noD_joint_flag': 64, 'noD_joint_one': 61, 'noD_joint_plain': 3, 'noD_one': 61, 'noD_plain': 3, 'pct': 96.6098, 'shift_?': 10, 'shift_A': 74, 'shift_R': 152, 'shift_covered': 505255066343000, 'total': 522985076729000}
+(15, 'stock') {'?': 188, 'A': 48, 'contrast': 0, 'withoutD': 0}
+(30, 'both') {'chord_?': 20, 'chord_A': 70, 'chord_R': 146, 'chord_covered': 496997252400000, 'intersection_?': 12, 'intersection_A': 71, 'intersection_R': 153, 'intersection_covered': 507800500707000, 'noD_exact': 57, 'noD_flag': 52, 'noD_joint_flag': 52, 'noD_joint_one': 54, 'noD_joint_plain': 1, 'noD_one': 54, 'noD_plain': 1, 'pct': 97.0966, 'shift_?': 12, 'shift_A': 71, 'shift_R': 153, 'shift_covered': 507800500707000, 'total': 522985076729000}
+(30, 'exact') {'?': 72, 'A': 48, 'R': 116, 'contrast': 38, 'withoutD': 38}
+(30, 'flag') {'?': 121, 'A': 45, 'R': 70, 'contrast': 30, 'withoutD': 30}
+(30, 'six') {'chord_?': 25, 'chord_A': 70, 'chord_R': 141, 'chord_covered': 481419101564000, 'intersection_?': 20, 'intersection_A': 70, 'intersection_R': 146, 'intersection_covered': 491203473755000, 'noD_exact': 57, 'noD_flag': 50, 'noD_joint_flag': 52, 'noD_joint_one': 54, 'noD_joint_plain': 1, 'noD_one': 54, 'noD_plain': 1, 'pct': 93.923, 'shift_?': 20, 'shift_A': 70, 'shift_R': 146, 'shift_covered': 491203473755000, 'total': 522985076729000}
+(30, 'stock') {'?': 191, 'A': 45, 'contrast': 0, 'withoutD': 0}
+Checked 1416 adjacent intervals, 944 age inputs, three D tests and seven no-D tests per age input.
+{'cpu': 2.2483, 'wall': 7.0276, 'peak_rss': 43106304}

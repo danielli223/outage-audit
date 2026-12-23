@@ -1,0 +1,20 @@
+9211251 43
+DatGeracaoConjuntoDados date32[day] nulls 0 compressed bytes 3526
+IdeConjuntoUnidadeConsumidora int64 nulls 0 compressed bytes 9139399
+DscConjuntoUnidadeConsumidora string nulls 0 compressed bytes 9198334
+DscAlimentadorSubestacao string nulls 58 compressed bytes 12248061
+DscSubestacaoDistribuicao string nulls 44 compressed bytes 9871477
+NumOrdemInterrupcao string nulls 0 compressed bytes 69763048
+DscTipoInterrupcao string nulls 0 compressed bytes 393999
+IdeMotivoInterrupcao int64 nulls 0 compressed bytes 1775855
+DatInicioInterrupcao timestamp[ms] nulls 0 compressed bytes 55633032
+DatFimInterrupcao timestamp[ms] nulls 0 compressed bytes 55333649
+DscFatoGeradorInterrupcao string nulls 4 compressed bytes 6064030
+NumNivelTensao int64 nulls 0 compressed bytes 2563931
+NumUnidadeConsumidora int64 nulls 0 compressed bytes 10234545
+NumConsumidorConjunto int64 nulls 0 compressed bytes 11845902
+NumAno int64 nulls 0 compressed bytes 4386
+NomAgenteRegulado string nulls 0 compressed bytes 9566
+SigAgente string nulls 0 compressed bytes 6097
+NumCPFCNPJ int64 nulls 0 compressed bytes 4983
+CPU 0.084487 wall 0.2720930840005167 peak RSS 50839552

@@ -1,0 +1,10 @@
+Range https://dadosabertos.aneel.gov.br/dataset/db9c9f60-b3b5-4504-9dfe-2637922d53ce/resource/3f841488-80a8-42f2-a6ca-e0c593b228de/download/indqual-municipio.csv bytes 0-2182846/2182847 "1796446849.4688551-2182847-1879839370" 5266ddad92c5ae6df164f76ac9e8061aed1e96f16da8da0f1e640d1691ca71a1
+Exploratory municipality crosswalk
+Generation dates and row counts {'2026-12-05': 42699} groups 15162 municipalities 5574 invalid link rows 0
+Distinct panel codes 236
+No link histories 0 operators 0 ticks 0 flag gains 0 demand gains 0
+Single municipality histories 51 operators 24 ticks 124584703 flag gains 18 demand gains 2
+Multiple municipalities histories 185 operators 34 ticks 455493684 flag gains 72 demand gains 7
+One-to-one nationally in crosswalk histories 0 operators 0 ticks 0 flag gains 0 demand gains 0
+Panel-linked municipality codes 1104 linked to multiple panel histories 87
+{'rss': 56508416, 'cpu': 0.179879, 'wall': 10.356803125003353}

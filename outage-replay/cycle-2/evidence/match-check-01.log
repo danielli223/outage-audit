@@ -1,0 +1,4 @@
+Annual endpoints matched 1434 {'cpu': 2.8684, 'wall': 8.9643, 'peak_rss': 74629120}
+Segment endpoints matched 1 294 {'cpu': 3.2143, 'wall': 10.0454, 'peak_rss': 75235328}
+Segment endpoints matched 2 345 {'cpu': 3.7146, 'wall': 11.6086, 'peak_rss': 75382784}
+Matched both clock segments, annual views and the single-order example. {'cpu': 3.7174, 'wall': 11.6183, 'peak_rss': 75415552}

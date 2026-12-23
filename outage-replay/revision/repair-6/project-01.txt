@@ -1,0 +1,8 @@
+Projected row groups, bytes 43 130346722
+K0048 15 weighted sampled lengths 605 T, P 434451 46918
+K0048 30 weighted sampled lengths 602 T, P 217639 23744
+K0103 15 weighted sampled lengths 953 T, P 433555 43349
+K0103 30 weighted sampled lengths 932 T, P 216469 21431
+K0153 15 weighted sampled lengths 3273 T, P 1006199 98696
+K0153 30 weighted sampled lengths 3171 T, P 504558 49275
+Complete. CPU, wall, RSS (1.175367, 3.6804741249943618, 158138368)

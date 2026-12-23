@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-22T14:53:28.458172+00:00",
+  "protocol": "revision/paired-repair/transfer/freeze.md",
+  "sha256": "913a2476a1703b835314552e7a2e49ba3f787a49b74f1b76cd5882c155a5be96",
+  "expected_bytes": 424438257,
+  "source": "https://dadosabertos.aneel.gov.br/dataset/ccb25653-f07b-4f28-84c2-62a89d1f5a56/resource/691de320-cb3d-471b-b9ec-8c1b86af8c83/download/interrupcoes-energia-eletrica-2025.parquet",
+  "full_annual_file_present": false,
+  "prior_access": "Two fragments as recorded in revision/repair-6/occurrences/METHODS.md"
+}

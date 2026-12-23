@@ -1,0 +1,5 @@
+# Common-halving diagnostic
+
+Recorded before the supplementary calculation at 07:05 Pacific on December 22, 2026. The [all-field audit](fields-01.json) found every complete retained 2025 row vector occurs two, four or six times. The parent authorized this additional bounded calculation on the pre-existing anonymous selected inputs. The original requirements and decisions, S10 and SEARCH-01 remain in effect. There is no new source scan or inference about causes. The original transfer and earlier collapse diagnostics remain intact.
+
+Halve the multiplicity of each full row, retaining 743,028 weighted rows. The numeric inputs depend only on the history and start, end and weight, so exactly halving each of those projection multiplicities gives the same arrays. Verify parity and the exact 2:1 scaling of all four reference totals for every key/grid pair. Recompute all integer, sampled, continuous and point-estimate tests, retaining possible changes from rounding or field quantization. This is separate from keeping only one copy of every triple. Neither operation establishes intended true weights.

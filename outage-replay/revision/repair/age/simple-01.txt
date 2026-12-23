@@ -1,0 +1,4 @@
+K0103 15 accept if <= 43355 {'lag3': 43492, 'flag_adj': 43492, 'flag_ends': 43421, 'flag_starts': 43482, 'flag_both': 43416, 'flag_all': 43416, 'exact_adj': 43492, 'exact_ends': 43421, 'exact_starts': 43482, 'exact_both': 43416, 'exact_all': 43416}
+K0153 15 accept if <= 100619 {'lag3': 101099, 'flag_adj': 101099, 'flag_ends': 100889, 'flag_starts': 100997, 'flag_both': 100787, 'flag_all': 100787, 'exact_adj': 101099, 'exact_ends': 100472, 'exact_starts': 100983, 'exact_both': 100356, 'exact_all': 100356}
+K0153 30 accept if <= 50455 {'lag3': 50625, 'flag_adj': 50625, 'flag_ends': 50510, 'flag_starts': 50568, 'flag_both': 50453, 'flag_all': 50453, 'exact_adj': 50625, 'exact_ends': 50325, 'exact_starts': 50558, 'exact_both': 50258, 'exact_all': 50258}
+checked 472 {'cpu': 2.0061, 'wall': 6.2695, 'peak_rss': 82624512}

@@ -1,0 +1,47 @@
+result collapse 30 K0052 six 327311 33001 32377 33143 ? R
+result single_end 15 K0052 six 359645 36290 35856 36472 ? R
+result collapse 15 K0103 six 433444 43281 42997 43587 ? R
+size collapse-15-K0103.json.gz 5310 4911
+result collapse 15 K0103 both 433444 43281 43214 43333 A R
+result single_end 15 K0103 six 433555 43349 43065 43655 ? R
+size single_end-15-K0103.json.gz 5310 4911
+result single_end 15 K0103 both 433555 43349 43282 43401 ? R
+result clean_rows 30 K0108 six 964145 101219 96696 104055 R R
+result collapse 30 K0108 six 964125 101219 96696 104055 R R
+result collapse 30 K0151 six 1989841 244051 206631 253010 R R
+result collapse 15 K0153 six 1003599 98422 94598 101161 ? R
+result collapse 30 K0153 six 503944 49137 46876 50670 ? R
+result single_end 15 K0153 six 1006199 98696 94851 101435 ? R
+result single_end 30 K0153 six 504558 49275 47003 50808 ? R
+result clean_rows 15 K0178 six 2454335 255155 234093 264908 ? R
+result clean_rows 30 K0178 six 1234299 127682 116522 132985 ? R
+result collapse 15 K0178 six 2454335 255155 234093 264908 ? R
+result collapse 30 K0178 six 1234299 127682 116522 132985 ? R
+result single_end 15 K0208 six 955030 100416 88852 100656 ? R
+size single_end-15-K0208.json.gz 4929 4929
+result single_end 15 K0208 both 955030 100416 90553 100452 ? R
+result single_end 30 K0208 six 473570 49879 44151 50017 ? R
+size single_end-30-K0208.json.gz 1726 1726
+result single_end 30 K0208 both 473570 49879 44626 49898 ? R
+result clean_rows 15 K0218 six 1075448 113693 108744 115903 R R
+result collapse 15 K0218 six 1075057 113469 108520 115679 R R
+result single_end 30 K0218 six 280925 30007 28418 30616 R R
+result single_end 15 K0228 six 2529567 252853 240598 255203 ? A
+size single_end-15-K0228.json.gz 32472 4996
+result single_end 15 K0228 both 2529567 252853 249395 253826 ? A
+result single_end 30 K0228 six 1260601 126603 120255 127919 ? A
+size single_end-30-K0228.json.gz 10029 4997
+result single_end 30 K0228 both 1260601 126603 124870 127107 ? A
+total clean_rows 15 both 136 136 new reversals 0
+total clean_rows 15 six 136 135 new reversals 0
+total clean_rows 30 both 136 136 new reversals 0
+total clean_rows 30 six 136 135 new reversals 0
+total collapse 15 both 236 236 new reversals 1
+total collapse 15 six 236 233 new reversals 0
+total collapse 30 both 236 236 new reversals 0
+total collapse 30 six 236 233 new reversals 0
+total single_end 15 both 236 233 new reversals 0
+total single_end 15 six 236 231 new reversals 0
+total single_end 30 both 236 234 new reversals 0
+total single_end 30 six 236 233 new reversals 0
+{'cpu': 3.3892, 'wall': 10.5945, 'peak_rss': 209911808}

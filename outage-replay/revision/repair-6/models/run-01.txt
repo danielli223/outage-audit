@@ -1,0 +1,9 @@
+Exploratory alternatives. Versions 3.11.11 2.3.4 1.16.3
+Thread environment {'OPENBLAS_NUM_THREADS': '1', 'OMP_NUM_THREADS': '1', 'VECLIB_MAXIMUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'BLIS_NUM_THREADS': '1', 'NUMEXPR_NUM_THREADS': '1'} priority 15
+Aligned archived keys and grids 472 {'cpu': 0.3554, 'wall': 1.1118, 'peak_rss': 67633152}
+Evaluated arrays 1416 {'cpu': 2.3347, 'wall': 7.2973, 'peak_rss': 78299136}
+Saved point-summary.csv 70 d8538cc999fd007a11bf8648160998e8ac141852c9669c4f3c37c078abe9043b
+Saved continuous-summary.csv 18 2e0be161831b17a5dba31bcb0af9ee29e34267847c92bfd549b2323fa81aa8d5
+Saved continuous-detail.csv 1416 152b4966932ecb7acd1654397d73e396fa21751d847c5209fca5d7761a051a55
+Saved point-detail.csv 8496 65a98fa3a070681d313bae7083d2be8dcfe086e19e04c6b5720346433a2d4f53
+Complete {'cpu': 2.4004, 'wall': 7.5064, 'peak_rss': 82427904}

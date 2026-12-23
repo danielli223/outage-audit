@@ -1,0 +1,5 @@
+emergency SHA256 9de05927f181c241993610d73ed41263096be30f9f4fa858b83dc81cddd96801
+raw, selected emergency rows 11580049 875444 {'cpu': 1.2744, 'wall': 3.9826, 'peak_rss': 226836480}
+complete year {'cpu': 6.4862, 'wall': 20.2746, 'peak_rss': 255213568}
+complete segment 1 {'cpu': 7.0703, 'wall': 22.0993, 'peak_rss': 318423040}
+complete segment 2 {'cpu': 8.2432, 'wall': 25.765, 'peak_rss': 424902656}

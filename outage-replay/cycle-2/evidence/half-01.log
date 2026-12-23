@@ -1,0 +1,6 @@
+change K0087 [('T', '9132854', 4566427), ('stock_U', '918442', 459221), ('flag_U', '910382', 451161), ('dUpper', '2962', 2962), ('flag', 'A', 'A'), ('demand', '0', 1)]
+totals [('gain', 71), ('demand', 5), ('near', 50)]
+demand operators 3
+counts [('both_changes', 0), ('dUpper_not_scaled', 228), ('demand_changes', 1), ('exact_changes', 0), ('flag_U_not_scaled', 237), ('flag_changes', 0), ('gain_changes', 0), ('six_changes', 0)]
+15 minutes raw and half flags [(('?', '?'), 119), (('A', 'A'), 50), (('R', 'R'), 70)]
+30 minutes raw and half flags [(('?', '?'), 129), (('?', 'A'), 1), (('A', 'A'), 48), (('R', 'R'), 61)]

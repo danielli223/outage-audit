@@ -1,0 +1,12 @@
+Evidence and code identities 50 16
+Input counts 9211251 702957 689814
+Replays 5702 including 38 pooled histories
+Integer field and block comparisons, including repeated tests {'tested': 267624, 'settled': 143087}
+stock accept 53 reject 0 unresolved 183
+flag accept 53 reject 90 unresolved 93
+exact accept 57 reject 127 unresolved 52
+age_tight accept 76 reject 146 unresolved 14
+age_tail accept 78 reject 158 unresolved 0
+paired accept 78 reject 158 unresolved 0
+Primary checks {'gain': 90, 'new_reject': 90, 'demand': 9, 'unresolved': 52, 'unresolved_T': 125743314, 'severe': 20, 'severe_T': 63305250}
+Complete. Digest checks verify file consistency. Raw-source verification requires replay.

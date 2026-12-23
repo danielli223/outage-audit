@@ -1,0 +1,9 @@
+variant,batch,field,groups,bytes,median_bytes
+base,whole,bands,236,15493938,57806.5
+base,whole,tail,236,2582407,9635.0
+base,daily,bands,236,15523650,57930.5
+base,daily,tail,236,2617367,9780.0
+m30,whole,bands,236,7743766,28863.0
+m30,whole,tail,236,1290721,4811.0
+m30,daily,bands,236,7773588,28988.0
+m30,daily,tail,236,1325911,4959.5

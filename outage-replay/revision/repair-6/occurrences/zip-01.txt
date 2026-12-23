@@ -1,0 +1,4 @@
+Exploratory https://dadosabertos.aneel.gov.br/dataset/ced06b4c-45a5-4cae-8a7e-f576ffc3b412/resource/d6024771-f068-414a-8476-656e5fb83aea/download/ocorrencias-emergenciais-rede-distribuicao-2024.zip bytes 0-524287/351971255 "1795704796.9757411-351971255-1728647729" f9c1d3d97b89e7fdb1ff83d075d3371f6b286c60713b260bcd17c59d3f72c5fe
+Fields ['DatGeracaoConjuntoDados', 'NomAgente', 'NumCPFCNPJ', 'NumOcorrencia', 'IdeConjUndConsumidoras', 'DthInicioOcorrenciaAberta', 'DscCanalAtendimento', 'DthFimOcorrenciaAberta', 'DscOcorrenciaAberta', 'DscNumInterrupcao', 'MdaPreparo', 'MdaDeslocamento', 'MdaExecucao', 'NumVeiculo', 'CodIBGE']
+Complete prefix rows by opening year {'2025': 17857}
+CPU wall RSS 0.118139 4.974454333001631 51691520

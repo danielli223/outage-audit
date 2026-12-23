@@ -1,24 +1,31 @@
 # What can aggregate outage reports certify about long interruptions?
 
-This repository contains reproducible checks for the paper’s analysis of aggregate outage reports. It includes a small standalone verifier for the original sampled results. It needs only Python 3.9 or later and uses no network services.
+Given an outage count every 15 minutes, can an auditor tell how much interruption time fell beyond eight hours per episode? This archive includes the data used in the calculations, bounds on the answer, and examples where the same counts support opposite decisions.
 
-## Run the sampled check
+## Reproduce the results
 
-[Download the ZIP](https://github.com/danielli223/outage-audit/archive/refs/heads/main.zip), extract it, open the extracted folder in a terminal and run
+[Download the verification archive](https://github.com/danielli223/outage-audit/releases/latest/download/outage-audit.zip) and extract it. In the extracted `outage-audit` folder, use Python 3.11 on macOS or Linux with more than 12 GiB of free disk space.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 -B run_checks.py
+```
+
+After installation, the checks run offline. Keep Python assertions enabled. The program checks the file fingerprints, replays the sampled and continuous-time results, and verifies the supplied assignments and counterexamples. It also checks the transfer results and sensitivity to changes in the input records. [AUDIT.md](AUDIT.md) describes the scope of each check and how to trace results to the underlying files.
+
+## Run just the sampled check
+
+With Python 3.9 or later, these commands need no additional packages.
 
 ```sh
 cd outage-verifier
 python3 -B verify.py
 ```
 
-The script checks the upper and lower bounds for 236 histories on two sampling grids, reconstructs both possible decisions for each of the 52 unresolved cases at the primary grid, and tests the age-count counterexamples. The final line should read `All checks passed.` Compare the complete output with [expected.txt](outage-verifier/expected.txt).
+The script checks the upper and lower bounds for 236 histories on two sampling grids, reconstructs both decisions for each of the 52 unresolved cases on the primary grid, and tests the age-count counterexamples. Compare the output with [expected.txt](outage-verifier/expected.txt). Its final line should read `All checks passed.`
 
-- [Data definitions and limits](outage-verifier/README.md)
-- [Protocol excerpts](outage-verifier/protocol.txt)
-- [File fingerprints](outage-verifier/SHA256SUMS)
+## Data and limits
 
-These checks use archived, derived inputs. They do not validate a live utility feed or the accuracy of individual source records.
-
-## Data attribution
-
-The derived database uses the [interruption records](https://dadosabertos.aneel.gov.br/dataset/interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao) published by Agência Nacional de Energia Elétrica (ANEEL), Brazil. The source and derived databases are available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The research code and accompanying explanatory text are separate from the database.
+The derived database uses interruption and emergency records published by Agência Nacional de Energia Elétrica (ANEEL), Brazil, under the Open Database License 1.0. [Data sources, attribution and license](DATA.md) describe what the archive contains. These checks use pseudonymized data. They cannot validate a live utility feed or establish individual customer histories.

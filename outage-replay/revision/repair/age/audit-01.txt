@@ -1,0 +1,2 @@
+verified all 104 witnesses, five horizons each [255605, 249716] T 125743314 {'cpu': 0.8515, 'wall': 2.6624, 'peak_rss': 80625664}
+verified 472 aggregate series, age sums, three-threshold intervals and simple joint decisions {'cpu': 2.5119, 'wall': 7.8519, 'peak_rss': 92340224}

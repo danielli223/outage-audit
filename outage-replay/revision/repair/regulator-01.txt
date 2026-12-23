@@ -1,0 +1,7 @@
+Exploratory cross-check 25.0.1 threads 1 1
+Row groups, compressed bytes 4 6569410
+Matching days 30 of 30. Mismatch day numbers []
+Monthly counts for codes 0 to 8 then other. Table [205, 0, 0, 347, 0, 0, 198, 0, 0, 0] archive [205, 0, 0, 347, 0, 0, 198, 0, 0, 0]
+Day 23 counts [0, 0, 0, 9, 0, 0, 177, 0, 0, 0]
+Absolute count discrepancy over all cells 0
+CPU / wall / RSS 0.397406 1.2416030839958694 113557504

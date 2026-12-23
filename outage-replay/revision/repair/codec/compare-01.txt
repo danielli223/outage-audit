@@ -1,0 +1,57 @@
+Exploratory follow-up. All new byte totals calculated from statistics, sampled at 15 minutes.
+Input daily.csv.gz 97c85dcc396c78d5ce2c655baf7c35b3db7ffe5228f054f94e3d6753c4e0a907
+Input key.csv d0227172d855a13a349e161c99378e9ae4d20a6111039dfb5ca5aff27710196d
+Verified run/records.jsonl.gz 6b3f46c33f4ea90ed47fe420c9317338491a07ea68c872eeeedd3eb60d21355a
+Verified tables/cost-keys.csv 6718b0108a17f144ffbb186ef7995413a52cc45007368264f78dda3d14f5ad55
+{
+  "M": 4982357,
+  "dense_pair": 43733907,
+  "exact_arbitrary_abstain": 152,
+  "exact_arbitrary_accept": 53,
+  "exact_arbitrary_reject": 31,
+  "exact_one_unit_abstain": 52,
+  "exact_one_unit_accept": 57,
+  "exact_one_unit_reject": 127,
+  "flag": 68768,
+  "flag_arbitrary_abstain": 168,
+  "flag_arbitrary_accept": 53,
+  "flag_arbitrary_reject": 15,
+  "flag_one_unit_abstain": 93,
+  "flag_one_unit_accept": 53,
+  "flag_one_unit_reject": 90,
+  "index_max": 127566,
+  "index_min": 127359,
+  "q": 80106,
+  "tight_max": 127509,
+  "tight_min": 127416
+}
+Nonempty day batches 81283
+Reconciled all bitmap and index bytes by history and field, both batch horizons 7552
+whole flag old 149828 new 68768 settled 143 vs new exact cheaper/equal/dearer 236 0 0
+whole balanced old 20720 new 14042 settled 54 vs new exact cheaper/equal/dearer 236 0 0
+whole small old 59134 new 32284 settled 119 vs new exact cheaper/equal/dearer 236 0 0
+whole uniform old 67664 new 41725 settled 56 vs new exact cheaper/equal/dearer 234 2 0
+whole reserved old 176134 new 95090 settled 165 vs new exact cheaper/equal/dearer 234 2 0
+whole dyadic old 173997 new 92953 settled 175 vs new exact cheaper/equal/dearer 234 2 0
+whole sqrt old 176134 new 95090 settled 178 vs new exact cheaper/equal/dearer 234 2 0
+whole exact old 208516 new 127458 settled 184 vs new exact cheaper/equal/dearer 0 236 0
+daily flag old 157571 new 143605 settled 143 vs new exact cheaper/equal/dearer 235 1 0
+daily balanced old 91933 new 91780 settled 54 vs new exact cheaper/equal/dearer 235 1 0
+daily small old 111470 new 108004 settled 119 vs new exact cheaper/equal/dearer 235 1 0
+daily uniform old 122267 new 120212 settled 56 vs new exact cheaper/equal/dearer 234 2 0
+daily reserved old 185856 new 171243 settled 165 vs new exact cheaper/equal/dearer 233 3 0
+daily dyadic old 182307 new 166692 settled 175 vs new exact cheaper/equal/dearer 233 3 0
+daily sqrt old 185856 new 171243 settled 178 vs new exact cheaper/equal/dearer 233 3 0
+daily exact old 216512 new 201483 settled 184 vs new exact cheaper/equal/dearer 0 236 0
+price-summary.csv 16 rows 1413771916b22f04935e1cf6f0b2e0651543e1678d24d565324486e157633888
+price-detail.csv 3776 rows 7b67991237054283fb44182a5946fe482b65da9f6a17130f24ca9cbf1dcc44f8
+Single decoded-symbol error transitions [(('exact', 'abstain', 'abstain'), 52), (('exact', 'accept', 'abstain'), 1), (('exact', 'accept', 'accept'), 56), (('exact', 'reject', 'abstain'), 22), (('exact', 'reject', 'reject'), 105), (('flag', 'abstain', 'abstain'), 93), (('flag', 'accept', 'accept'), 53), (('flag', 'reject', 'abstain'), 21), (('flag', 'reject', 'reject'), 69)]
+{'field': 'flag', 'mode': 'original', 'accept': 53, 'reject': 90, 'abstain': 93, 'settled': 143, 'settled_T': 352205315, 'reject_T': 294153754, 'reject_operators': 25}
+{'field': 'flag', 'mode': 'guarded', 'accept': 53, 'reject': 69, 'abstain': 114, 'settled': 122, 'settled_T': 312706614, 'reject_T': 254655053, 'reject_operators': 22}
+{'field': 'exact', 'mode': 'original', 'accept': 57, 'reject': 127, 'abstain': 52, 'settled': 184, 'settled_T': 454335073, 'reject_T': 389523004, 'reject_operators': 31}
+{'field': 'exact', 'mode': 'guarded', 'accept': 56, 'reject': 105, 'abstain': 75, 'settled': 161, 'settled_T': 415803655, 'reject_T': 353089161, 'reject_operators': 29}
+Two histogram prices {'dense': 43733907, 'marked': 317849, 'compositions': 209098}
+guard-summary.csv 4 rows 76e1c0251c9086cfd2bb06f9ba833097e567953901e5494242f6022ccd21909b
+guard-detail.csv 472 rows ed0e02c0cd1155c2c760336db87c48e55097c4ee02592bc9c1f5ac704362689c
+histograms.csv 236 rows b6fe12fd3919353d7424743f677a66836d382d293d381ef2940d0cfc2882d508
+Checks passed

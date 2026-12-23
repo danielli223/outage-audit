@@ -1,0 +1,4 @@
+pairs f2403625ab318356a411541fc860097fe73380d39bf25d562ec912ba355c1214
+236 pairs of same-key grids agree for x, A6, A12 on every even fine tick with zero extension. D agrees too.
+Ambiguities among the quarter-hour cases 5 among half-hour cases 11
+Only ambiguous at 30 minutes ['K0048', 'K0052', 'K0108', 'K0208', 'K0227', 'K0231']

@@ -1,0 +1,33 @@
+{
+  "stage": "exploratory",
+  "inputs": {
+    "results/run/records.jsonl.gz": "6b3f46c33f4ea90ed47fe420c9317338491a07ea68c872eeeedd3eb60d21355a",
+    "revision/repair/age/run-01/series-001.zip": "aa75a3aee18f9bed9beebb8317c48bb642051b329fa65db0ed09f02126d67f60",
+    "revision/repair/age/run-01/series-021.zip": "ce6a254654e10102d2f1ff68ba0f11c4c76b5c27de884a973f462dbe4b935704",
+    "revision/repair/age/run-01/series-041.zip": "1c8be5107012182ec4a2865d12bbbde2f5b41b50afc9f9bc5ada98c7865862a7",
+    "revision/repair/age/run-01/series-061.zip": "5604e71f355301fa994d6afe680df1007fdc1639b23023951ed3ab8c33c17794",
+    "revision/repair/age/run-01/series-081.zip": "e7f4176c2f7392a262f57bea2718522ff6d7bec1453b5aa6e8dc19d2c156a23b",
+    "revision/repair/age/run-01/series-101.zip": "25945317e00830bd15eb151b899b7c6b606de4f3e3472f128a122d8e22d1c863",
+    "revision/repair/age/run-01/series-121.zip": "c2aa85dd1f48c6fed2299b932348f3ac191b575841942545e3b88293fcefd7eb",
+    "revision/repair/age/run-01/series-141.zip": "2c378162f730634aa7b85d97e1d98ca2f110afd490b4753a9493c0f251017dbd",
+    "revision/repair/age/run-01/series-161.zip": "26df51eadcc13e763b67ec99256c35547674068c8559778aef92a0f1cffbd9f1",
+    "revision/repair/age/run-01/series-181.zip": "2468fd4b913ca10e5e5121026cff42fde90f17cd4318d851774aeda6399b10d6",
+    "revision/repair/age/run-01/series-201.zip": "bbfd67f9277c0286210739fa37a99e8262eec50d96d151c07d1d13512af4e709",
+    "revision/repair/age/run-01/series-221.zip": "7697ab9ea3b8ae96efb2a865b713b39038c361b420fd2fb7c8be243049401cf6",
+    "study/windows.py": "c955af83d1f348eba1362bbcb0c2a289763b3016b0b5b9018eae1dfc5de1c322",
+    "revision/repair/age/decode.py": "cbc0766ec748e4b7be99fa621d80e45b81b33ad7044fca101c259046b3a630cb",
+    "revision/repair/age/limits.py": "1e63afd4e44958aa605a9d1ee779d56764d57a0474caeb88b21a5d0a77fdc04e",
+    "revision/repair-6/models/models.py": "e75c35dd0b3687213f2bea5dbf90c0d55006d37b4300fea62d5d118c6f9f44e9",
+    "revision/repair-6/models/hourly.py": "b357c404cbd8bac363c2b5fe47273324247401f705e0c54ff2733b348175a5fb",
+    "revision/repair-6/models/run-01/point-detail.csv": "65a98fa3a070681d313bae7083d2be8dcfe086e19e04c6b5720346433a2d4f53"
+  },
+  "stats": {
+    "cpu": 1.9586,
+    "wall": 6.6834,
+    "peak_rss": 84377600
+  },
+  "outputs": {
+    "point-detail.csv": "4c3b705256952337a4982219233541f134be961b5dae6398b2828d6ff0fa23ac",
+    "point-summary.csv": "2e367b9ee1998cef0218e5bf6b77bdf2337092670f6aa6a3c800b1583bc3a98d"
+  }
+}

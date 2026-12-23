@@ -1,0 +1,35 @@
+emergency SHA256 9de05927f181c241993610d73ed41263096be30f9f4fa858b83dc81cddd96801
+raw, selected emergency rows 11580049 875444 {'cpu': 1.5282, 'wall': 4.7759, 'peak_rss': 228261888}
+completed partitions 8 186 {'cpu': 3.9832, 'wall': 12.4489, 'peak_rss': 288096256}
+completed partitions 16 360 {'cpu': 4.6911, 'wall': 14.6647, 'peak_rss': 292012032}
+completed partitions 24 540 {'cpu': 6.0044, 'wall': 18.7677, 'peak_rss': 295223296}
+completed partitions 32 720 {'cpu': 6.8614, 'wall': 21.4459, 'peak_rss': 298532864}
+completed partitions 40 894 {'cpu': 7.8385, 'wall': 24.5003, 'peak_rss': 300744704}
+completed partitions 48 1086 {'cpu': 9.6131, 'wall': 30.0459, 'peak_rss': 301203456}
+completed partitions 56 1302 {'cpu': 11.3827, 'wall': 35.5761, 'peak_rss': 304054272}
+completed partitions 64 1434 {'cpu': 12.134, 'wall': 37.9237, 'peak_rss': 304168960}
+number original matched orders, all histories, open histories 166176 95 33
+patterns Counter({('?', '?', '?'): 55, ('?', '?', 'A'): 12, ('?', '?', 'R'): 6, ('?', 'R', 'R'): 1, ('?', 'A', 'A'): 1})
+widths 89669144 88237562 74110788
+first change {'panel': 'number', 'group': 16, 'view': 'original', 'n': 8880, 'T': 9107510, 'P': 1056786, 'orders': 6073, 'L': 505778, 'U': 1701660, 'base': '?', 'unit_L': 531222, 'unit_U': 1639848, 'unit': '?', 'all_L': 983702, 'all_U': 1159204, 'all': 'R', 'attempts': 6073, 'single': '?', 'weight': '', 'length': '', 'single_L': '', 'single_U': ''}
+number unique matched orders, all histories, open histories 166176 95 33
+patterns Counter({('?', '?', '?'): 55, ('?', '?', 'A'): 11, ('?', '?', 'R'): 5, ('?', 'R', 'R'): 2, ('?', 'A', 'A'): 2})
+widths 44773603 43323150 37049789
+first change {'panel': 'number', 'group': 16, 'view': 'unique', 'n': 8880, 'T': 4553755, 'P': 528393, 'orders': 6073, 'L': 252889, 'U': 850830, 'base': '?', 'unit_L': 278627, 'unit_U': 787360, 'unit': '?', 'all_L': 491851, 'all_U': 579602, 'all': 'R', 'attempts': 6073, 'single': '?', 'weight': '', 'length': '', 'single_L': '', 'single_U': ''}
+occid original matched orders, all histories, open histories 259611 131 38
+patterns Counter({('?', '?', '?'): 47, ('?', '?', 'A'): 15, ('?', '?', 'R'): 7, ('?', 'R', 'R'): 3, ('?', 'A', 'A'): 3})
+widths 89669144 86658323 60865326
+first change {'panel': 'occid', 'group': 5, 'view': 'original', 'n': 4119, 'T': 5317224, 'P': 603018, 'orders': 3590, 'L': 412878, 'U': 769208, 'base': '?', 'unit_L': 444137, 'unit_U': 733475, 'unit': '?', 'all_L': 601980, 'all_U': 604472, 'all': 'R', 'attempts': 3590, 'single': '?', 'weight': '', 'length': '', 'single_L': '', 'single_U': ''}
+occid unique matched orders, all histories, open histories 259611 131 38
+patterns Counter({('?', '?', '?'): 47, ('?', '?', 'A'): 13, ('?', '?', 'R'): 5, ('?', 'R', 'R'): 5, ('?', 'A', 'A'): 5})
+widths 44773603 41728448 30425402
+first change {'panel': 'occid', 'group': 5, 'view': 'unique', 'n': 4119, 'T': 2658612, 'P': 301509, 'orders': 3590, 'L': 206439, 'U': 384604, 'base': '?', 'unit_L': 238143, 'unit_U': 348502, 'unit': '?', 'all_L': 300990, 'all_U': 302236, 'all': 'R', 'attempts': 3590, 'single': '?', 'weight': '', 'length': '', 'single_L': '', 'single_U': ''}
+strict original matched orders, all histories, open histories 251897 131 38
+patterns Counter({('?', '?', '?'): 47, ('?', '?', 'A'): 15, ('?', '?', 'R'): 7, ('?', 'R', 'R'): 3, ('?', 'A', 'A'): 3})
+widths 89669144 86714306 60962346
+first change {'panel': 'strict', 'group': 5, 'view': 'original', 'n': 4119, 'T': 5317224, 'P': 603018, 'orders': 3590, 'L': 412878, 'U': 769208, 'base': '?', 'unit_L': 444137, 'unit_U': 733475, 'unit': '?', 'all_L': 601980, 'all_U': 604472, 'all': 'R', 'attempts': 3590, 'single': '?', 'weight': '', 'length': '', 'single_L': '', 'single_U': ''}
+strict unique matched orders, all histories, open histories 251897 131 38
+patterns Counter({('?', '?', '?'): 47, ('?', '?', 'A'): 13, ('?', '?', 'R'): 5, ('?', 'R', 'R'): 5, ('?', 'A', 'A'): 5})
+widths 44773603 41782358 30473912
+first change {'panel': 'strict', 'group': 5, 'view': 'unique', 'n': 4119, 'T': 2658612, 'P': 301509, 'orders': 3590, 'L': 206439, 'U': 384604, 'base': '?', 'unit_L': 238143, 'unit_U': 348502, 'unit': '?', 'all_L': 300990, 'all_U': 302236, 'all': 'R', 'attempts': 3590, 'single': '?', 'weight': '', 'length': '', 'single_L': '', 'single_U': ''}
+{'cpu': 12.1511, 'wall': 37.9731, 'peak_rss': 304168960}

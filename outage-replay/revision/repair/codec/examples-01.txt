@@ -1,0 +1,6 @@
+Exploratory synthetic checks 3.11.11 more-itertools 11.1.0
+Exhaustive flag masks 2047 other small packets 2008 invalid packets rejected 6
+Four-tick multisets 405 flag/exact classes across five support settings 1661 joint histogram and one-error checks 6644
+Equal histograms {1:1,3:1}, first three ticks at b=2 give 0 versus 1.
+Missed replacement at tick 18, 36 ticks, b=32, p=10. Observed [4,4], true [0,0], guarded [0,4].
+Checks passed

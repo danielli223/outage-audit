@@ -1,0 +1,4 @@
+Agência Nacional de Energia Elétrica (ANEEL), Brazil. Interrupções de Energia Elétrica nas Redes de Distribuição. Retrieved 2026-12-22, ODbL 1.0. https://opendatacommons.org/licenses/odbl/1-0/
+e7234c20b9f8d478ffea7d83c121de8811e93a869e13e6ced38ed58b26fe566c dm-interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao.pdf
+fc9f9413fd440d5e50ab477ec18cf8feafd083197785d63859f629379d051d6e interrupcoes-energia-eletrica-2023.parquet
+efc99645fb2a7d55f5ce2f6f2b080c83282a95a412b1667a8b50d1ef32b09819 interrupcoes-energia-eletrica-2024.parquet

@@ -1,0 +1,4 @@
+Exploratory fixture comparisons only 3.11.11 2.3.4 11.1.0
+Companion implementation d17229c27c2b8dcd64676483b0836c1c3ae019ad0a03496c17c432044b5cbbe4
+Checked support and composition ranks 1287
+Verified 20 cases, 184 batches including midnight, singleton, forced tail, ties, changed flags and exact acceptance.

@@ -1,0 +1,17 @@
+K0048 15 T, P, maximum acceptable, continuous reject 434451 46918 43445 1
+12,24,48 preserved. Original weighted long runs and new P 982 39779
+K0048 30 T, P, maximum acceptable, continuous reject 217639 23744 21763 1
+12,24,48 preserved. Original weighted long runs and new P 982 20007
+K0103 15 T, P, maximum acceptable, continuous reject 433555 43349 43355 1
+Coexisting swaps (first tick, length, start difference, second length, available weights) [(796, 35, 9, 30, 1, 1), (21347, 30, 5, 42, 1, 1)]
+All six thresholds and carries preserved. P after both 43358
+K0103 30 T, P, maximum acceptable, continuous reject 216469 21431 21646 1
+K0153 15 T, P, maximum acceptable, continuous reject 1006199 98696 100619 1
+Threshold, opposite excess 1 129060
+Threshold, opposite excess 3 113176
+Threshold, opposite excess 6 101435
+K0153 30 T, P, maximum acceptable, continuous reject 504558 49275 50455 1
+Threshold, opposite excess 1 65135
+Threshold, opposite excess 3 57004
+Threshold, opposite excess 6 50808
+Finished {'cpu': 0.1057, 'wall': 0.3308, 'peak_rss': 40468480}

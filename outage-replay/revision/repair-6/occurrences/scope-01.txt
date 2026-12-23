@@ -1,0 +1,5 @@
+Exploratory time compatibility, no row join
+Equal start possible rows 0 of 689814
+Positive overlap upper limit rows 399 percent 0.05784167906131218
+Positive overlap upper limit continuous unit-ms 144840668000 of 522985076729000 percent 0.02769499063068934
+Original 2024 multi-end orders 17077 of 642502 exposure 201496904 of 580078387

@@ -1,0 +1,63 @@
+Exploratory audit. Python 3.11.11
+Verified archive, code, source manifest and sanitized environment 50 16 efc99645fb2a7d55f5ce2f6f2b080c83282a95a412b1667a8b50d1ef32b09819
+V01 matched block checks 248 production ce99d01ff4bebac446ff07a4bb73da743f24df8f896b96db4759ab4e38b17ac9 V02 archive 0db643496eb1403da0a333547bc774d5a202fad8306310b04ce6a1ada36e5e4d
+Batches 4982357 80106
+stock settled, exposure, flag-only, other-only 53 58051561 90 0
+flag settled, exposure, flag-only, other-only 143 352205315 0 0
+small settled, exposure, flag-only, other-only 119 328056216 26 2
+balanced settled, exposure, flag-only, other-only 54 59731106 90 1
+reserved settled, exposure, flag-only, other-only 165 402692810 0 22
+sqrt settled, exposure, flag-only, other-only 178 441666080 0 35
+exact settled, exposure, flag-only, other-only 184 454335073 0 41
+age_convex settled, exposure, flag-only, other-only 191 501534394 5 53
+age_tight settled, exposure, flag-only, other-only 222 560762172 0 79
+Near, gained near, gained >20% 29 1 65
+Mask counts (demanding, complementary) Counter({(False, True): 58, (False, False): 23, (True, True): 6, (True, False): 3})
+Demanding 9 93199132 7 flag block / exact only / neither 4 3 2
+New rejection increases total 72997560
+New rejection increases positive 0
+New rejection increases demand 27283093
+Local width >=4 pp 0
+Ambiguity and severity 52 125743314 19 20 63305250 12
+Threshold distance pp across ambiguous 0.6818946350435221
+Threshold distance pp across ambiguous 1.550395912268319
+Flag false reject panel b rank 13 43349 433555 sampled and continuous percentages 9.998500766915386 10.094460513024853
+Flag false accept panel b rank 21 142988 1235680 sampled and continuous percentages 11.571604298847598 11.610291675067007
+flag false accepts and rejects, MAE in pp 1 1 1.8216053659921545
+reserved false accepts and rejects, MAE in pp 0 2 1.0293794523691173
+exact false accepts and rejects, MAE in pp 0 4 0.6069235451915207
+Exploratory decision stakes. Exact receiver can also compute any coarsening.
+stock abstentions / minimax errors at 90% count / lower bound on misclassified time share in pp at 90% weighted 183 160 79.9924626910811
+flag abstentions / minimax errors at 90% count / lower bound on misclassified time share in pp at 90% weighted 93 70 29.283151571720254
+reserved abstentions / minimax errors at 90% count / lower bound on misclassified time share in pp at 90% weighted 71 48 20.579587341184634
+exact abstentions / minimax errors at 90% count / lower bound on misclassified time share in pp at 90% weighted 52 29 11.676952084063771
+Equal per-error cost for breakeven vs each certificate using flag and reserved midpoint with 2 errors, unit cost of deferral [('flag', 46.5), ('exact', 26.0), ('age_tight', 7.0)]
+Menu hours / p / exact counts and T% / flag gain / paired rejections
+2 5 236 100.0 236 236
+2 10 236 100.0 235 236
+2 20 236 100.0 227 235
+4 5 236 100.0 233 236
+4 10 228 98.9962 206 228
+4 20 206 87.4251 124 185
+8 5 208 89.9637 147 199
+8 10 184 78.323 90 158
+8 20 184 74.6368 29 76
+12 5 167 73.4004 85 160
+12 10 162 66.599 37 91
+12 20 191 77.7593 8 31
+24 5 152 59.4212 8 42
+24 10 199 78.8053 1 19
+24 20 227 86.264 1 10
+Exploratory joint checks. Drop each operator in turn AFTER each specified deletion, restricting to its remaining keys.
+base 38 ranges N, operators, gain%, open %, open T%, severe %, severe T%, severe operators, demanding % [(218, 235), (37, 37), (35.616, 40.909), (20.175, 23.744), (18.515, 24.863), (6.787, 9.132), (7.963, 12.517), (11, 12), (3.03, 4.128)]
+peak_three 38 ranges N, operators, gain%, open %, open T%, severe %, severe T%, severe operators, demanding % [(218, 235), (37, 37), (32.877, 38.182), (21.719, 25.571), (24.021, 30.207), (7.24, 9.589), (10.435, 14.925), (12, 13), (1.732, 2.752)]
+no3 38 ranges N, operators, gain%, open %, open T%, severe %, severe T%, severe operators, demanding % [(218, 235), (37, 37), (25.571, 30.909), (27.826, 31.05), (32.722, 37.968), (5.882, 8.257), (10.619, 14.801), (10, 11), (0.457, 0.909)]
+clean_rows 22 ranges N, operators, gain%, open %, open T%, severe %, severe T%, severe operators, demanding % [(119, 135), (21, 21), (36.134, 45.833), (16.923, 22.689), (12.694, 20.232), (5.645, 8.403), (5.56, 9.343), (6, 7), (3.817, 5.833)]
+clean_population 37 ranges N, operators, gain%, open %, open T%, severe %, severe T%, severe operators, demanding % [(212, 228), (36, 36), (35.377, 40.845), (20.721, 24.528), (19.437, 26.345), (7.009, 9.434), (8.401, 13.263), (11, 12), (2.679, 3.774)]
+single_end 38 ranges N, operators, gain%, open %, open T%, severe %, severe T%, severe operators, demanding % [(218, 235), (37, 37), (43.836, 49.545), (19.737, 22.667), (20.805, 28.452), (6.787, 9.132), (11.261, 17.279), (8, 9), (2.597, 4.128)]
+F12 same target, sum / pool / pool only [('stock', '7', '5', '0'), ('flag', '21', '6', '0'), ('exact', '28', '17', '0')]
+F13–16 sample controls
+Population changes, row over, ticks over, excess 236 1 22 17401
+Invalid, zero duration count and reported weight 13143 10698 6292586
+Same-order extras, multi-end clusters, code-3 share of T and excess 1517 17077 0.4103461417189467 0.7207168272313121
+Complete

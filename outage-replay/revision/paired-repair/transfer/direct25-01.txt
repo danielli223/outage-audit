@@ -1,0 +1,2 @@
+Verified paired totals, sampled and trusted continuous age endpoints plus net uniform 2025 histories/grids 478 max score difference 5.551115123125783e-17 {'cpu': 4.6891, 'wall': 14.6568, 'peak_rss': 38486016}
+Exclusive execution 2026-12-22T15:02:49.469296+00:00 exit 0 CPU 4.731 wall 14.795 peak RSS 38535168

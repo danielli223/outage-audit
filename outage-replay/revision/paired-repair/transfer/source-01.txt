@@ -1,0 +1,2 @@
+{'cpu': 2.1733, 'wall': 279.6415, 'peak_rss': 80510976}
+Exclusive execution 2026-12-22T14:58:23.449260+00:00 exit 0 CPU 2.209 wall 279.703 peak RSS 81199104

@@ -1,0 +1,1 @@
+Exclusive execution 2026-12-22T14:58:30.800385+00:00 exit 0 CPU 2.35 wall 7.351 peak RSS 332333056

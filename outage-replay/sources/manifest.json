@@ -1,0 +1,33 @@
+{
+  "title": "Interrupções de Energia Elétrica nas Redes de Distribuição",
+  "id": "ccb25653-f07b-4f28-84c2-62a89d1f5a56",
+  "metadata_modified": "2026-12-14T12:50:41.509609",
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "notes": "Dados de todas as interrupções de energia elétrica ocorridas nas redes de distribuição de energia elétrica do país. Não constam as interrupções ocorridas em áreas sob gestão de permissionárias de serviço público (cooperativas).",
+  "catalogue": "https://dadosabertos.aneel.gov.br/api/3/action/package_show?id=ccb25653-f07b-4f28-84c2-62a89d1f5a56",
+  "attribution": "Agência Nacional de Energia Elétrica (ANEEL), Brazil. Interrupções de Energia Elétrica nas Redes de Distribuição. Retrieved 2026-12-22, ODbL 1.0.",
+  "files": [
+    {
+      "filename": "dm-interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao.pdf",
+      "sha256": "e7234c20b9f8d478ffea7d83c121de8811e93a869e13e6ced38ed58b26fe566c",
+      "bytes": 165260,
+      "url": "https://dadosabertos.aneel.gov.br/dataset/ccb25653-f07b-4f28-84c2-62a89d1f5a56/resource/101e4650-6a02-4f1f-8034-4c267b1ea462/download/dm-interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao.pdf",
+      "modified": "2026-10-19T16:47:31.584525"
+    },
+    {
+      "filename": "interrupcoes-energia-eletrica-2023.parquet",
+      "sha256": "fc9f9413fd440d5e50ab477ec18cf8feafd083197785d63859f629379d051d6e",
+      "bytes": 246009645,
+      "url": "https://dadosabertos.aneel.gov.br/dataset/ccb25653-f07b-4f28-84c2-62a89d1f5a56/resource/ddc26540-cd8c-4eef-a1ad-a234d24ed9c4/download/interrupcoes-energia-eletrica-2023.parquet",
+      "modified": "2026-11-12T17:39:14.316031"
+    },
+    {
+      "filename": "interrupcoes-energia-eletrica-2024.parquet",
+      "sha256": "efc99645fb2a7d55f5ce2f6f2b080c83282a95a412b1667a8b50d1ef32b09819",
+      "bytes": 254287817,
+      "url": "https://dadosabertos.aneel.gov.br/dataset/ccb25653-f07b-4f28-84c2-62a89d1f5a56/resource/fc5ca52c-329c-4443-a2d6-08ccec711ade/download/interrupcoes-energia-eletrica-2024.parquet",
+      "modified": "2026-11-12T17:37:38.794119"
+    }
+  ]
+}

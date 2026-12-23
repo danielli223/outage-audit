@@ -1,0 +1,5 @@
+field,mode,accept,reject,abstain,settled,settled_T,reject_T,reject_operators
+flag,original,53,90,93,143,352205315,294153754,25
+flag,guarded,53,69,114,122,312706614,254655053,22
+exact,original,57,127,52,184,454335073,389523004,31
+exact,guarded,56,105,75,161,415803655,353089161,29

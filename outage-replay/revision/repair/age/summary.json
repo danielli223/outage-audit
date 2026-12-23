@@ -1,0 +1,1260 @@
+{
+  "15": {
+    "T": 580078387,
+    "decisions": {
+      "tight": {
+        "settled": 222,
+        "accept": 76,
+        "reject": 146,
+        "T_settled": 560762172,
+        "pct_T": 96.67007,
+        "severe_resolved": 14,
+        "width": 12952021,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          0,
+          0
+        ],
+        "strip5": [
+          0,
+          12
+        ],
+        "flag": [
+          79,
+          0
+        ],
+        "exact": [
+          39,
+          1
+        ],
+        "original_union": [
+          0,
+          1
+        ],
+        "union": [
+          0,
+          12
+        ],
+        "union_flag": [
+          0,
+          12
+        ]
+      },
+      "convex": {
+        "settled": 191,
+        "accept": 66,
+        "reject": 125,
+        "T_settled": 501534394,
+        "pct_T": 86.45976,
+        "severe_resolved": 5,
+        "width": 26810426,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          0,
+          31
+        ],
+        "strip5": [
+          0,
+          43
+        ],
+        "flag": [
+          53,
+          5
+        ],
+        "exact": [
+          18,
+          11
+        ],
+        "original_union": [
+          0,
+          32
+        ],
+        "union": [
+          0,
+          43
+        ],
+        "union_flag": [
+          0,
+          43
+        ]
+      },
+      "block": {
+        "settled": 228,
+        "accept": 76,
+        "reject": 152,
+        "T_settled": 568716259,
+        "pct_T": 98.04128,
+        "severe_resolved": 14,
+        "width": 8853214,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          6,
+          0
+        ],
+        "strip5": [
+          0,
+          6
+        ],
+        "flag": [
+          85,
+          0
+        ],
+        "exact": [
+          44,
+          0
+        ],
+        "original_union": [
+          5,
+          0
+        ],
+        "union": [
+          0,
+          6
+        ],
+        "union_flag": [
+          0,
+          6
+        ]
+      },
+      "lag3": {
+        "settled": 234,
+        "accept": 76,
+        "reject": 158,
+        "T_settled": 578638633,
+        "pct_T": 99.7518,
+        "severe_resolved": 19,
+        "width": 2237954,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          12,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          91,
+          0
+        ],
+        "exact": [
+          50,
+          0
+        ],
+        "original_union": [
+          11,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "lag4": {
+        "settled": 234,
+        "accept": 76,
+        "reject": 158,
+        "T_settled": 578638633,
+        "pct_T": 99.7518,
+        "severe_resolved": 19,
+        "width": 2197607,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          12,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          91,
+          0
+        ],
+        "exact": [
+          50,
+          0
+        ],
+        "original_union": [
+          11,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "strip5": {
+        "settled": 234,
+        "accept": 76,
+        "reject": 158,
+        "T_settled": 578638633,
+        "pct_T": 99.7518,
+        "severe_resolved": 19,
+        "width": 1641207,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          12,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          91,
+          0
+        ],
+        "exact": [
+          50,
+          0
+        ],
+        "original_union": [
+          11,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "flag": {
+        "settled": 143,
+        "accept": 53,
+        "reject": 90,
+        "T_settled": 352205315,
+        "pct_T": 60.71685,
+        "severe_resolved": 0,
+        "width": 112753420,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          0,
+          79
+        ],
+        "strip5": [
+          0,
+          91
+        ],
+        "flag": [
+          0,
+          0
+        ],
+        "exact": [
+          0,
+          41
+        ],
+        "original_union": [
+          0,
+          80
+        ],
+        "union": [
+          0,
+          91
+        ],
+        "union_flag": [
+          0,
+          91
+        ]
+      },
+      "inter_flag": {
+        "settled": 234,
+        "accept": 76,
+        "reject": 158,
+        "T_settled": 578638633,
+        "pct_T": 99.7518,
+        "severe_resolved": 19,
+        "width": 1641207,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          12,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          91,
+          0
+        ],
+        "exact": [
+          50,
+          0
+        ],
+        "original_union": [
+          11,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "joint_flag": {
+        "settled": 234,
+        "accept": 76,
+        "reject": 158,
+        "T_settled": 578638633,
+        "pct_T": 99.7518,
+        "severe_resolved": 19,
+        "width": 1434387,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          12,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          91,
+          0
+        ],
+        "exact": [
+          50,
+          0
+        ],
+        "original_union": [
+          11,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "exact": {
+        "settled": 184,
+        "accept": 57,
+        "reject": 127,
+        "T_settled": 454335073,
+        "pct_T": 78.32305,
+        "severe_resolved": 0,
+        "width": 54047245,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          1,
+          39
+        ],
+        "strip5": [
+          0,
+          50
+        ],
+        "flag": [
+          41,
+          0
+        ],
+        "exact": [
+          0,
+          0
+        ],
+        "original_union": [
+          0,
+          39
+        ],
+        "union": [
+          0,
+          50
+        ],
+        "union_flag": [
+          0,
+          50
+        ]
+      },
+      "inter_exact": {
+        "settled": 234,
+        "accept": 76,
+        "reject": 158,
+        "T_settled": 578638633,
+        "pct_T": 99.7518,
+        "severe_resolved": 19,
+        "width": 1641207,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          12,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          91,
+          0
+        ],
+        "exact": [
+          50,
+          0
+        ],
+        "original_union": [
+          11,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "joint_exact": {
+        "settled": 235,
+        "accept": 77,
+        "reject": 158,
+        "T_settled": 579644832,
+        "pct_T": 99.92526,
+        "severe_resolved": 20,
+        "width": 1309837,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          13,
+          0
+        ],
+        "strip5": [
+          1,
+          0
+        ],
+        "flag": [
+          92,
+          0
+        ],
+        "exact": [
+          51,
+          0
+        ],
+        "original_union": [
+          12,
+          0
+        ],
+        "union": [
+          1,
+          0
+        ],
+        "union_flag": [
+          1,
+          0
+        ]
+      },
+      "original_union": {
+        "settled": 223,
+        "accept": 76,
+        "reject": 147,
+        "T_settled": 561697481,
+        "pct_T": 96.83131,
+        "severe_resolved": 14,
+        "width": null,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          1,
+          0
+        ],
+        "strip5": [
+          0,
+          11
+        ],
+        "flag": [
+          80,
+          0
+        ],
+        "exact": [
+          39,
+          0
+        ],
+        "original_union": [
+          0,
+          0
+        ],
+        "union": [
+          0,
+          11
+        ],
+        "union_flag": [
+          0,
+          11
+        ]
+      },
+      "union": {
+        "settled": 234,
+        "accept": 76,
+        "reject": 158,
+        "T_settled": 578638633,
+        "pct_T": 99.7518,
+        "severe_resolved": 19,
+        "width": null,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          12,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          91,
+          0
+        ],
+        "exact": [
+          50,
+          0
+        ],
+        "original_union": [
+          11,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "union_flag": {
+        "settled": 234,
+        "accept": 76,
+        "reject": 158,
+        "T_settled": 578638633,
+        "pct_T": 99.7518,
+        "severe_resolved": 19,
+        "width": null,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          12,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          91,
+          0
+        ],
+        "exact": [
+          50,
+          0
+        ],
+        "original_union": [
+          11,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      }
+    },
+    "prices": {
+      "daily_age2_dense": 5194410,
+      "daily_age2_enum": 841873,
+      "daily_age2_index": 1025157,
+      "daily_age3_dense": 7782044,
+      "daily_age3_enum": 1502240,
+      "daily_age3_index": 1873547,
+      "daily_age4_dense": 10348857,
+      "daily_age4_enum": 1674070,
+      "daily_age4_index": 2066161,
+      "daily_age5_dense": 12946540,
+      "daily_age5_enum": 2448948,
+      "daily_age5_index": 3078032,
+      "daily_age6_dense": 15523650,
+      "daily_age6_enum": 2543589,
+      "daily_age6_index": 3177009,
+      "daily_age8_dense": 2617367,
+      "daily_age8_enum": 439313,
+      "daily_age8_index": 531227,
+      "totals4": 2535,
+      "whole_age2_dense": 5164699,
+      "whole_age2_enum": 702680,
+      "whole_age2_index": 1334956,
+      "whole_age3_dense": 7747033,
+      "whole_age3_enum": 1306348,
+      "whole_age3_index": 2577713,
+      "whole_age4_dense": 10329289,
+      "whole_age4_enum": 1423369,
+      "whole_age4_index": 2767807,
+      "whole_age5_dense": 12911635,
+      "whole_age5_enum": 2137457,
+      "whole_age5_index": 4288056,
+      "whole_age6_dense": 15493938,
+      "whole_age6_enum": 2170528,
+      "whole_age6_index": 4335811,
+      "whole_age8_dense": 2582407,
+      "whole_age8_enum": 355011,
+      "whole_age8_index": 673466
+    }
+  },
+  "30": {
+    "T": 289868893,
+    "decisions": {
+      "tight": {
+        "settled": 220,
+        "accept": 77,
+        "reject": 143,
+        "T_settled": 278542532,
+        "pct_T": 96.09259,
+        "severe_resolved": 11,
+        "width": 6706726,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          0,
+          0
+        ],
+        "strip5": [
+          0,
+          15
+        ],
+        "flag": [
+          90,
+          1
+        ],
+        "exact": [
+          35,
+          3
+        ],
+        "original_union": [
+          0,
+          3
+        ],
+        "union": [
+          0,
+          15
+        ],
+        "union_flag": [
+          0,
+          15
+        ]
+      },
+      "convex": {
+        "settled": 192,
+        "accept": 66,
+        "reject": 126,
+        "T_settled": 253113171,
+        "pct_T": 87.31988,
+        "severe_resolved": 5,
+        "width": 13406514,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          0,
+          28
+        ],
+        "strip5": [
+          0,
+          43
+        ],
+        "flag": [
+          66,
+          5
+        ],
+        "exact": [
+          15,
+          11
+        ],
+        "original_union": [
+          0,
+          31
+        ],
+        "union": [
+          0,
+          43
+        ],
+        "union_flag": [
+          0,
+          43
+        ]
+      },
+      "block": {
+        "settled": 228,
+        "accept": 77,
+        "reject": 151,
+        "T_settled": 283933820,
+        "pct_T": 97.9525,
+        "severe_resolved": 11,
+        "width": 4586165,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          8,
+          0
+        ],
+        "strip5": [
+          0,
+          7
+        ],
+        "flag": [
+          97,
+          0
+        ],
+        "exact": [
+          40,
+          0
+        ],
+        "original_union": [
+          5,
+          0
+        ],
+        "union": [
+          0,
+          7
+        ],
+        "union_flag": [
+          0,
+          7
+        ]
+      },
+      "lag3": {
+        "settled": 235,
+        "accept": 77,
+        "reject": 158,
+        "T_settled": 289364335,
+        "pct_T": 99.82594,
+        "severe_resolved": 16,
+        "width": 1216063,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          15,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          104,
+          0
+        ],
+        "exact": [
+          47,
+          0
+        ],
+        "original_union": [
+          12,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "lag4": {
+        "settled": 235,
+        "accept": 77,
+        "reject": 158,
+        "T_settled": 289364335,
+        "pct_T": 99.82594,
+        "severe_resolved": 16,
+        "width": 1192102,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          15,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          104,
+          0
+        ],
+        "exact": [
+          47,
+          0
+        ],
+        "original_union": [
+          12,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "strip5": {
+        "settled": 235,
+        "accept": 77,
+        "reject": 158,
+        "T_settled": 289364335,
+        "pct_T": 99.82594,
+        "severe_resolved": 16,
+        "width": 880380,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          15,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          104,
+          0
+        ],
+        "exact": [
+          47,
+          0
+        ],
+        "original_union": [
+          12,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "flag": {
+        "settled": 131,
+        "accept": 50,
+        "reject": 81,
+        "T_settled": 147632091,
+        "pct_T": 50.93064,
+        "severe_resolved": 0,
+        "width": 61760498,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          1,
+          90
+        ],
+        "strip5": [
+          0,
+          104
+        ],
+        "flag": [
+          0,
+          0
+        ],
+        "exact": [
+          0,
+          57
+        ],
+        "original_union": [
+          0,
+          92
+        ],
+        "union": [
+          0,
+          104
+        ],
+        "union_flag": [
+          0,
+          104
+        ]
+      },
+      "inter_flag": {
+        "settled": 235,
+        "accept": 77,
+        "reject": 158,
+        "T_settled": 289364335,
+        "pct_T": 99.82594,
+        "severe_resolved": 16,
+        "width": 880380,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          15,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          104,
+          0
+        ],
+        "exact": [
+          47,
+          0
+        ],
+        "original_union": [
+          12,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "joint_flag": {
+        "settled": 236,
+        "accept": 78,
+        "reject": 158,
+        "T_settled": 289868893,
+        "pct_T": 100.0,
+        "severe_resolved": 17,
+        "width": 776312,
+        "continuous_FA": 2,
+        "continuous_FR": 0,
+        "tight": [
+          16,
+          0
+        ],
+        "strip5": [
+          1,
+          0
+        ],
+        "flag": [
+          105,
+          0
+        ],
+        "exact": [
+          48,
+          0
+        ],
+        "original_union": [
+          13,
+          0
+        ],
+        "union": [
+          1,
+          0
+        ],
+        "union_flag": [
+          1,
+          0
+        ]
+      },
+      "exact": {
+        "settled": 188,
+        "accept": 60,
+        "reject": 128,
+        "T_settled": 233902962,
+        "pct_T": 80.69267,
+        "severe_resolved": 0,
+        "width": 25413735,
+        "continuous_FA": 0,
+        "continuous_FR": 0,
+        "tight": [
+          3,
+          35
+        ],
+        "strip5": [
+          0,
+          47
+        ],
+        "flag": [
+          57,
+          0
+        ],
+        "exact": [
+          0,
+          0
+        ],
+        "original_union": [
+          0,
+          35
+        ],
+        "union": [
+          0,
+          47
+        ],
+        "union_flag": [
+          0,
+          47
+        ]
+      },
+      "inter_exact": {
+        "settled": 235,
+        "accept": 77,
+        "reject": 158,
+        "T_settled": 289364335,
+        "pct_T": 99.82594,
+        "severe_resolved": 16,
+        "width": 880380,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          15,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          104,
+          0
+        ],
+        "exact": [
+          47,
+          0
+        ],
+        "original_union": [
+          12,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "joint_exact": {
+        "settled": 236,
+        "accept": 78,
+        "reject": 158,
+        "T_settled": 289868893,
+        "pct_T": 100.0,
+        "severe_resolved": 17,
+        "width": 695744,
+        "continuous_FA": 2,
+        "continuous_FR": 0,
+        "tight": [
+          16,
+          0
+        ],
+        "strip5": [
+          1,
+          0
+        ],
+        "flag": [
+          105,
+          0
+        ],
+        "exact": [
+          48,
+          0
+        ],
+        "original_union": [
+          13,
+          0
+        ],
+        "union": [
+          1,
+          0
+        ],
+        "union_flag": [
+          1,
+          0
+        ]
+      },
+      "original_union": {
+        "settled": 223,
+        "accept": 77,
+        "reject": 146,
+        "T_settled": 280486587,
+        "pct_T": 96.76326,
+        "severe_resolved": 11,
+        "width": null,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          3,
+          0
+        ],
+        "strip5": [
+          0,
+          12
+        ],
+        "flag": [
+          92,
+          0
+        ],
+        "exact": [
+          35,
+          0
+        ],
+        "original_union": [
+          0,
+          0
+        ],
+        "union": [
+          0,
+          12
+        ],
+        "union_flag": [
+          0,
+          12
+        ]
+      },
+      "union": {
+        "settled": 235,
+        "accept": 77,
+        "reject": 158,
+        "T_settled": 289364335,
+        "pct_T": 99.82594,
+        "severe_resolved": 16,
+        "width": null,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          15,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          104,
+          0
+        ],
+        "exact": [
+          47,
+          0
+        ],
+        "original_union": [
+          12,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      },
+      "union_flag": {
+        "settled": 235,
+        "accept": 77,
+        "reject": 158,
+        "T_settled": 289364335,
+        "pct_T": 99.82594,
+        "severe_resolved": 16,
+        "width": null,
+        "continuous_FA": 1,
+        "continuous_FR": 0,
+        "tight": [
+          15,
+          0
+        ],
+        "strip5": [
+          0,
+          0
+        ],
+        "flag": [
+          104,
+          0
+        ],
+        "exact": [
+          47,
+          0
+        ],
+        "original_union": [
+          12,
+          0
+        ],
+        "union": [
+          0,
+          0
+        ],
+        "union_flag": [
+          0,
+          0
+        ]
+      }
+    },
+    "prices": {
+      "daily_age2_dense": 2611097,
+      "daily_age2_enum": 685561,
+      "daily_age2_index": 841551,
+      "daily_age3_dense": 3907075,
+      "daily_age3_enum": 1201126,
+      "daily_age3_index": 1508356,
+      "daily_age4_dense": 5182066,
+      "daily_age4_enum": 1343450,
+      "daily_age4_index": 1668255,
+      "daily_age5_dense": 6488202,
+      "daily_age5_enum": 1931747,
+      "daily_age5_index": 2439779,
+      "daily_age6_dense": 7773588,
+      "daily_age6_enum": 2010602,
+      "daily_age6_index": 2522944,
+      "daily_age8_dense": 1325911,
+      "daily_age8_enum": 368383,
+      "daily_age8_index": 448118,
+      "totals4": 2437,
+      "whole_age2_dense": 2581323,
+      "whole_age2_enum": 573392,
+      "whole_age2_index": 1133110,
+      "whole_age3_dense": 3871944,
+      "whole_age3_enum": 1039693,
+      "whole_age3_index": 2135254,
+      "whole_age4_dense": 5162514,
+      "whole_age4_enum": 1138471,
+      "whole_age4_index": 2299200,
+      "whole_age5_dense": 6453172,
+      "whole_age5_enum": 1675311,
+      "whole_age5_index": 3491603,
+      "whole_age6_dense": 7743766,
+      "whole_age6_enum": 1704282,
+      "whole_age6_index": 3534055,
+      "whole_age8_dense": 1290721,
+      "whole_age8_enum": 290980,
+      "whole_age8_index": 574842
+    }
+  }
+}

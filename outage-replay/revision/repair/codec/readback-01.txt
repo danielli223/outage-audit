@@ -1,0 +1,10 @@
+whole matched exact minus flag 58690 positive 236 zero 0
+daily matched exact minus flag 57878 positive 235 zero 1
+Histogram pair with ranked cuts 209098
+Guarded flag and exact outcomes [(('abstain', 'abstain'), 75), (('abstain', 'accept'), 3), (('abstain', 'reject'), 36), (('accept', 'accept'), 53), (('reject', 'reject'), 69)]
+At most one unit of exact count error, using only the 32-tick perturbation bound: 184
+flag original 143 352205315 60.5932% of histories, 60.7168% of exposure
+flag guarded 122 312706614 51.6949% of histories, 53.9076% of exposure
+exact original 184 454335073 77.9661% of histories, 78.3230% of exposure
+exact guarded 161 415803655 68.2203% of histories, 71.6806% of exposure
+Readback passed

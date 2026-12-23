@@ -1,0 +1,6 @@
+run24-01 2160 history-grid rows 10 panels 106 coverage rows checked
+run25-01 478 history-grid rows 4 panels 52 coverage rows checked
+repeated25-02 478 history-grid rows 4 panels 52 coverage rows checked
+half25-01 478 history-grid rows 4 panels 52 coverage rows checked
+Checked protocol digest, recorded chronology, multiplicities, reference totals, changes and boundary arithmetic {'cpu': 0.0864, 'wall': 0.2789, 'peak_rss': 30605312}
+Exclusive execution 2026-12-22T15:09:10.223682+00:00 exit 0 CPU 0.108 wall 0.345 peak RSS 30605312

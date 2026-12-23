@@ -1,0 +1,45 @@
+{
+  "year": 2024,
+  "mode": "study",
+  "source": "interrupcoes-energia-eletrica-2024.parquet",
+  "python": "3.11.11",
+  "machine": "arm64",
+  "platform": "Darwin",
+  "numpy": "2.3.4",
+  "pandas": "2.3.3",
+  "arrow": "25.0.1",
+  "scipy": "1.16.3",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "arrow_cpu": 1,
+  "arrow_io": 1,
+  "allowed_cpu_fraction": 0.32,
+  "argv": [
+    "batch.py",
+    "--mode",
+    "study",
+    "--out",
+    "confirmation-01",
+    "--private",
+    "private-01",
+    "--seconds",
+    "1800"
+  ],
+  "code": {
+    "batch.py": "bd2cb53ca3f59cf1dd381c2b2f00d8ec1333dc00035c1f9ed49b19d7dbdb75f0",
+    "fields.py": "f2511ff54af64873bf1811e2171cdcceee0e207481f36dfc623543203e38c09e",
+    "packing.py": "94387bba8506bae3d466fcf0bffa7566cc75f9268e637bf2c906fadd97cce582",
+    "panel.py": "1554d279e591a260d93d2175ceb67c19e168ba46b5aaee639501ada63b867b01",
+    "treatments.py": "26e63821b9c27f28b27ce37964d04503dd0209ea51e474a402d2287ac924a439",
+    "screen.py": "dcb37348af717645b9c5a61d904ab56ff1318c5f245c987a004240c075289fa8",
+    "windows.py": "c955af83d1f348eba1362bbcb0c2a289763b3016b0b5b9018eae1dfc5de1c322"
+  },
+  "utc": "2026-12-22T10:58:15.369322+00:00",
+  "source_sha256": "efc99645fb2a7d55f5ce2f6f2b080c83282a95a412b1667a8b50d1ef32b09819"
+}

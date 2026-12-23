@@ -1,0 +1,15 @@
+verified efc99645fb2a7d55f5ce2f6f2b080c83282a95a412b1667a8b50d1ef32b09819 {'cpu': 0.4017, 'wall': 1.2653, 'peak_rss': 131760128}
+scan 9211251 702957 689814 59935178 {'cpu': 1.5732, 'wall': 4.9264, 'peak_rss': 382337024}
+done 20 bytes 1492285 {'cpu': 2.6659, 'wall': 8.3376, 'peak_rss': 404258816}
+done 40 bytes 2342691 {'cpu': 3.5814, 'wall': 11.1925, 'peak_rss': 404701184}
+done 60 bytes 3066760 {'cpu': 4.4253, 'wall': 13.8337, 'peak_rss': 404799488}
+done 80 bytes 3774137 {'cpu': 5.2784, 'wall': 16.5027, 'peak_rss': 423034880}
+done 100 bytes 5148751 {'cpu': 6.4532, 'wall': 20.172, 'peak_rss': 443809792}
+done 120 bytes 6477499 {'cpu': 7.5896, 'wall': 23.7283, 'peak_rss': 443908096}
+done 140 bytes 7609220 {'cpu': 8.6041, 'wall': 26.8925, 'peak_rss': 443908096}
+done 160 bytes 8606800 {'cpu': 9.6112, 'wall': 30.0428, 'peak_rss': 443957248}
+done 180 bytes 9727778 {'cpu': 10.6408, 'wall': 33.2624, 'peak_rss': 443957248}
+done 200 bytes 10896284 {'cpu': 11.686, 'wall': 36.5235, 'peak_rss': 444121088}
+done 220 bytes 12175810 {'cpu': 12.8062, 'wall': 40.0268, 'peak_rss': 444121088}
+done 236 bytes 13205909 {'cpu': 13.6691, 'wall': 42.7249, 'peak_rss': 444153856}
+complete 52 True {'cpu': 13.6782, 'wall': 42.7487, 'peak_rss': 444153856}

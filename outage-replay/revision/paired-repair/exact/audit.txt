@@ -1,0 +1,4 @@
+dual denominator 1 72
+grid histories 18
+integer search components 4
+prior endpoints 72

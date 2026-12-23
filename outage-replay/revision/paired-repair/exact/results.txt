@@ -1,0 +1,26 @@
+minutes 15 cases 6 max variables 52793
+before {'?': 1, 'A': 3, 'R': 2}
+after {'?': 1, 'A': 3, 'R': 2}
+shift_after {'?': 5, 'A': 1}
+sampled lo/hi/both tight 0 0 0
+summed gaps lo/hi 7351 17103 summed width from 55677 to 31223 reduction % 43.92119
+max gap pp lo/hi/width 0.131209 0.541646 0.672854
+_shift lo/hi/both tight 0 0 0
+summed gaps lo/hi 5343 13848 summed width from 163094 to 143903 reduction % 11.76683
+max gap pp lo/hi/width 0.070688 0.442086 0.504081
+original opposite 4 reassigned opposite 5 final {'opposite': 5, 'A': 1}
+changed or limited K0208_15 A
+changed or limited K0218_15 opposite
+minutes 30 cases 12 max variables 15561
+before {'A': 7, 'R': 5}
+after {'A': 7, 'R': 5}
+shift_after {'A': 1, '?': 11}
+sampled lo/hi/both tight 1 0 0
+summed gaps lo/hi 5550 9635 summed width from 35343 to 20158 reduction % 42.96466
+max gap pp lo/hi/width 0.114802 0.523354 0.615451
+_shift lo/hi/both tight 1 0 0
+summed gaps lo/hi 3766 7530 summed width from 199352 to 188056 reduction % 5.66636
+max gap pp lo/hi/width 0.078414 0.441155 0.457081
+original opposite 10 reassigned opposite 11 final {'A': 1, 'opposite': 11}
+changed or limited K0034_30 A
+changed or limited K0108_30 opposite

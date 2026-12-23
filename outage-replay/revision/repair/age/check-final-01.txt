@@ -1,0 +1,4 @@
+M05 15 min 8 8
+M05 30 min 4 4
+240 other synthetic histories pass pointwise containment
+472 direct three-tail and two-tail interval comparisons, whole three-tail rank prices pass {'cpu': 2.2192, 'wall': 6.9359, 'peak_rss': 49610752}

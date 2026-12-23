@@ -1,0 +1,2 @@
+Exact row multiplicities Counter({2: 740836, 4: 1078, 6: 12}) histories 239 {'cpu': 3.0768, 'wall': 9.6201, 'peak_rss': 263028736}
+ticks panel sizes 236 239 {'cpu': 4.3429, 'wall': 13.5746, 'peak_rss': 263897088}

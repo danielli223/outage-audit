@@ -1,0 +1,22 @@
+pairs f2403625ab318356a411541fc860097fe73380d39bf25d562ec912ba355c1214
+K0034_30 dualcols 1225 fixed lower slack x10 -87259860 old/new filler % 22.185 20.679 74.124 73.027 unabsorbed at fixed excess 0 0 0 0
+K0048_30 dualcols 641 fixed lower slack x10 -9218634 old/new filler % 15.535 13.242 60.078 57.919 unabsorbed at fixed excess 0 0 0 0
+K0052_30 dualcols 2399 fixed lower slack x10 -24422966 old/new filler % 19.716 17.156 61.508 59.072 unabsorbed at fixed excess 0 0 0 0
+K0103_15 dualcols 5310 fixed lower slack x10 -13847100 old/new filler % 7.399 6.519 53.574 52.754 unabsorbed at fixed excess 0 0 0 0
+K0103_30 dualcols 1624 fixed lower slack x10 -31703100 old/new filler % 14.41 12.646 54.911 53.224 unabsorbed at fixed excess 0 0 0 0
+K0108_30 dualcols 10277 fixed lower slack x10 8025366 old/new filler % 18.252 16.339 66.272 64.82 unabsorbed at fixed excess 0 0 0 0
+K0153_15 dualcols 18118 fixed lower slack x10 -26021940 old/new filler % 12.798 11.967 70.49 70.2 unabsorbed at fixed excess 0 0 0 0
+K0153_30 dualcols 5398 fixed lower slack x10 -56144940 old/new filler % 21.228 19.488 71.789 70.503 unabsorbed at fixed excess 0 0 0 0
+K0178_15 dualcols 52793 fixed lower slack x10 -40877323 old/new filler % 10.351 9.307 64.514 64.341 unabsorbed at fixed excess 0 0 0 0
+K0178_30 dualcols 15561 fixed lower slack x10 -147689323 old/new filler % 17.076 14.914 65.84 64.583 unabsorbed at fixed excess 0 0 0 0
+K0208_15 dualcols 5260 fixed lower slack x10 -270606107 old/new filler % 7.86 6.635 54.479 58.375 unabsorbed at fixed excess 0 0 0 0
+K0208_30 dualcols 1892 fixed lower slack x10 -384402107 old/new filler % 15.609 13.144 58.903 56.843 unabsorbed at fixed excess 0 0 0 0
+K0218_15 dualcols 35207 fixed lower slack x10 6889299 old/new filler % 12.492 11.589 64.861 64.612 unabsorbed at fixed excess 0 0 0 0
+K0218_30 dualcols 10170 fixed lower slack x10 -34105701 old/new filler % 22.788 20.953 66.101 65.109 unabsorbed at fixed excess 0 0 0 0
+K0226_15 dualcols 7603 fixed lower slack x10 -252211650 old/new filler % 7.972 6.855 66.756 65.724 unabsorbed at fixed excess 0 0 0 0
+K0226_30 dualcols 2531 fixed lower slack x10 -420241650 old/new filler % 15.571 13.166 67.876 65.545 unabsorbed at fixed excess 0 0 0 0
+K0227_30 dualcols 1153 fixed lower slack x10 -135324109 old/new filler % 22.308 19.681 68.178 65.562 unabsorbed at fixed excess 0 0 0 0
+K0231_30 dualcols 9069 fixed lower slack x10 -221580998 old/new filler % 19.929 18.265 71.652 70.353 unabsorbed at fixed excess 0 0 0 0
+15 Counter({'R': 156, 'A': 75, 'opposite': 5}) Counter({'R': 421570876629000, 'A': 93624125386000, 'opposite': 7790074714000})
+30 Counter({'R': 153, 'A': 72, 'opposite': 11}) Counter({'R': 418947950395000, 'A': 89428492172000, 'opposite': 14608634162000})
+All integer certificates and elapsed tests verified

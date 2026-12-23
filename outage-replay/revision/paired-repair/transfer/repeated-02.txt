@@ -1,0 +1,5 @@
+Counter({'rows': 1486056, 'kept': 723953, 'histories_with_repetition': 239, '15_changes_six': 2, '30_changes_flag': 2, '15_changes_flag': 1, '15_changes_exact': 1, '30_changes_six': 1, '15_changes_both': 0, '15_changes_reference': 0, '30_changes_both': 0, '30_changes_exact': 0, '30_changes_reference': 0}) {'cpu': 5.4057, 'wall': 16.8987, 'peak_rss': 152322048}
+Exclusive execution 2026-12-22T15:03:12.908954+00:00 exit 0 CPU 5.474 wall 17.118 peak RSS 152322048
+recomputed selective ranking, errors and exposure 2025 56
+verified 478 baseline histories/grids
+Exclusive execution 2026-12-22T15:03:20.206864+00:00 exit 0 CPU 0.119 wall 0.382 peak RSS 19775488

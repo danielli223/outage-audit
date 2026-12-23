@@ -1,0 +1,22 @@
+All 20 midpoint checks reproduced from original tables, zero ties at quota.
+base mid_stock common answers with net_uniform 190 sampled error ranks [136, 141, 142, 143, 145, 148, 155, 156, 162, 166, 167, 168, 173, 174, 178, 179, 180, 181, 182, 185, 186, 187, 190, 191, 193, 194, 199, 201, 203, 204, 205, 207, 210, 212, 213, 218, 219, 221, 222, 224, 229, 231, 233, 236]
+base mid_flag common answers with net_uniform 207 sampled error ranks [228, 235]
+base mid_reserved common answers with net_uniform 209 sampled error ranks [234, 236]
+base mid_exact common answers with net_uniform 212 sampled error ranks [232, 233, 234, 235]
+base net_uniform common answers with net_uniform 213 sampled error ranks [231, 232, 233, 236]
+base uniform_exact common answers with net_uniform 207 sampled error ranks [221, 235, 236]
+base new_first common answers with net_uniform 204 sampled error ranks [211, 224, 234, 235]
+base old_first common answers with net_uniform 212 sampled error ranks [233, 235, 236]
+m30 mid_stock common answers with net_uniform 190 sampled error ranks [140, 142, 143, 144, 145, 149, 156, 157, 166, 168, 169, 171, 176, 177, 179, 180, 182, 183, 184, 187, 188, 189, 192, 194, 196, 202, 204, 206, 207, 208, 209, 210, 211, 213, 220, 221, 224, 225, 229, 231, 235, 236]
+m30 mid_flag common answers with net_uniform 202 sampled error ranks [202, 216, 228, 233, 234]
+m30 mid_reserved common answers with net_uniform 207 sampled error ranks [235]
+m30 mid_exact common answers with net_uniform 210 sampled error ranks [233, 234, 235, 236]
+m30 net_uniform common answers with net_uniform 213 sampled error ranks [224, 225, 230, 234, 235, 236]
+m30 uniform_exact common answers with net_uniform 205 sampled error ranks [229, 235, 236]
+m30 new_first common answers with net_uniform 199 sampled error ranks [211, 221, 228, 232, 233, 234, 236]
+m30 old_first common answers with net_uniform 211 sampled error ranks [230, 232, 233, 234, 235]
+All 8496 point estimates and 1416 continuous intervals reconciled.
+base net uniform sampled errors at 213 and 236 0 4
+m30 net uniform sampled errors at 213 and 236 0 6
+m60 net uniform sampled errors at 213 and 236 1 10
+Checks passed. CPU, wall 0.156335 0.5472510409890674

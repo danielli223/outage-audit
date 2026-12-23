@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "repeated.py", line 61, in <module>
+    if __name__=='__main__':repeat(*(Path(x) for x in sys.argv[1:]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "repeated.py", line 27, in repeat
+    C=_mass(e-s,w,int(w.sum()))
+      ^^^^^
+NameError: name '_mass' is not defined
+Exclusive execution 2026-12-22T15:02:34.672592+00:00 exit 1 CPU 0.372 wall 1.173 peak RSS 122535936
