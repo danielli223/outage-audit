@@ -1,0 +1,80 @@
+15 balanced A R ? false-A false-R 54 0 182 0 0
+  time 10.3 block 54
+15 basic A R ? false-A false-R 45 91 100 0 0
+  time 67.12 block -
+15 both A R ? false-A false-R 77 158 1 1 0
+  time 99.93 block -
+15 convex A R ? false-A false-R 66 125 45 0 0
+  time 86.46 block -
+15 dyadic A R ? false-A false-R 56 119 61 0 0
+  time 75.19 block 82
+15 exact8 A R ? false-A false-R 57 127 52 0 0
+  time 78.32 block 90
+15 flag8 A R ? false-A false-R 53 90 93 0 0
+  time 60.72 block 67
+15 paired A R ? false-A false-R 78 158 0 2 0
+  time 100.0 block -
+15 planned A R ? false-A false-R 76 146 14 0 0
+  time 96.67 block -
+15 reserved A R ? false-A false-R 56 109 71 0 0
+  time 69.42 block 82
+15 six A R ? false-A false-R 76 156 4 0 0
+  time 99.14 block -
+15 small A R ? false-A false-R 53 66 117 0 0
+  time 56.55 block 60
+15 sqrt A R ? false-A false-R 56 122 58 0 0
+  time 76.14 block 88
+15 stock8 A R ? false-A false-R 53 0 183 0 0
+  time 10.01 block 53
+15 uniform A R ? false-A false-R 56 0 180 0 0
+  time 10.81 block 56
+30 balanced A R ? false-A false-R 53 0 183 0 0
+  time 10.23 block 53
+30 basic A R ? false-A false-R 45 91 100 0 0
+  time 66.93 block -
+30 both A R ? false-A false-R 78 158 0 2 0
+  time 100.0 block -
+30 convex A R ? false-A false-R 66 126 44 0 0
+  time 87.32 block -
+30 dyadic A R ? false-A false-R 56 119 61 0 0
+  time 74.59 block 80
+30 exact8 A R ? false-A false-R 60 128 48 0 0
+  time 80.69 block 94
+30 flag8 A R ? false-A false-R 50 81 105 0 0
+  time 50.93 block 63
+30 paired A R ? false-A false-R 78 158 0 2 0
+  time 100.0 block -
+30 planned A R ? false-A false-R 77 143 16 1 0
+  time 96.09 block -
+30 reserved A R ? false-A false-R 58 107 71 0 0
+  time 68.7 block 85
+30 six A R ? false-A false-R 77 155 4 1 0
+  time 98.95 block -
+30 small A R ? false-A false-R 50 70 116 0 0
+  time 55.96 block 58
+30 sqrt A R ? false-A false-R 57 121 58 0 0
+  time 76.34 block 90
+30 stock8 A R ? false-A false-R 49 0 187 0 0
+  time 9.13 block 49
+30 uniform A R ? false-A false-R 58 0 178 0 0
+  time 11.38 block 58
+15 {'T': 580078387, 'C': 522985076729000, 'width': 54047245, 'openT': 125743314, 'openwidth': 12949035, 'below10': 39555234, 'above10': 89935116, 'severe': 20}
+30 {'T': 289868893, 'C': 522985076729000, 'width': 25413735, 'openT': 55965931, 'openwidth': 5546219, 'below10': 15797361, 'above10': 39664829, 'severe': 17}
+menu comparisons {('lo', 'changed'): 235, ('lo', 'stock-none'): 0, ('lo', 'flag-none'): 1, ('hi', 'changed'): 0, ('hi', 'stock-none'): 49, ('hi', 'flag-none'): 49}
+15 min, first guaranteed tick improvement and count {0: 175, 1: 57, 2: 3, 7: 1}
+K0048 15 T P floor(T/10) 434451 46918 43445
+  same tick-lags [0, 48, 96, 192] alternative 39779
+K0048 30 T P floor(T/10) 217639 23744 21763
+  same tick-lags [0, 24, 48, 96] alternative 20007
+K0103 15 T P floor(T/10) 433555 43349 43355
+  same tick-lags [0, 1, 4, 12, 24, 48, 96, 192] alternative 43358
+K0103 30 T P floor(T/10) 216469 21431 21646
+K0153 15 T P floor(T/10) 1006199 98696 100619
+  same tick-lags [0, 4] alternative 129060
+  same tick-lags [0, 12] alternative 113176
+  same tick-lags [0, 24] alternative 101435
+K0153 30 T P floor(T/10) 504558 49275 50455
+  same tick-lags [0, 2] alternative 65135
+  same tick-lags [0, 6] alternative 57004
+  same tick-lags [0, 12] alternative 50808
+All checks passed.
